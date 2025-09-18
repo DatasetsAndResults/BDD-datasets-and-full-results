@@ -1,0 +1,64 @@
+{
+    "matches": [
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "DATO",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Tree id"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Species",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Species name"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Lon",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Longitude"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Lat",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Latitude"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Tree_height_(m)",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Tree height (m)"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Leaf_Area",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Specific leaf area (cm2/g)"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Leaf_dry_matter",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Leaf dry matter content"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Leaf_Nitrogen_Content(%)",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Leaf N concentration (%)"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Leaf_Phosphorus_Content(%)",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Leaf P concentration (%)"
+        },
+        {
+            "source_table": "combine_tree_leaf_info_source",
+            "source_column": "Slope(degrees)",
+            "target_table": "combine_tree_leaf_info_target",
+            "target_column": "Slope (degree)"
+        }
+    ]
+}

@@ -1,0 +1,160 @@
+{
+    "matches": [
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "x",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "x"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "y",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "y"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "Municipality",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "Municipality"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "collection data",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "collection data"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "BioRegion",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "BioRegion"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "Site",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "Site"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "species",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "species"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "individualnumberpersite",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "individualnumberpersite"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "ColectionNumber",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "ColectionNumber"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "NumberSoilSample",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "NumberSoilSample"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "DBH.cm.",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "DBH.cm."
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "Canopy.d1.m.",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "Canopy.d1.m."
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "Canopy.d2..m.",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "Canopy.d2..m."
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "TotalHeight",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "TotalHeight"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "HeightFirstbranch",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "HeightFirstbranch"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "Leafsample",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "Leafsample"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "leaffreshweight_g",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "leaffreshweight_g"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "leafdryweight_g",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "leafdryweight_g"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "Foliararea_cm2",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "Foliararea_cm2"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "petiolearea",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "petiolearea"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "vol_core_cm3",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "vol_core_cm3"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "dryweight_core_g",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "dryweight_core_g"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "wooddensity_core_g/cm3",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "wooddensity_core_g/cm3"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "vol_branch_cm3",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "vol_branch_cm3"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "dryweight_branch_g",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "dryweight_branch_g"
+        },
+        {
+            "source_table": "only_fttgdcr_source",
+            "source_column": "wooddensity_branch",
+            "target_table": "only_fttgdcr_target",
+            "target_column": "wooddensity_branch"
+        }
+    ]
+}

@@ -1,0 +1,962 @@
+[
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Species name [VAL] Rhododendron arboreum Sm. [VAL] Pieris formosa (Wall.) D.Don [VAL] Quercus lamellosa Sm. [VAL] Shorea robusta Gaertn. [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Pinus roxburghii Sarg. [VAL] Eurya acuminata DC. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Quercus lanata Sm. [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Aegle marmelos (L.) Correa [VAL] Schima wallichii (DC.) Korth. [VAL] Ficus semicordata Buch.-Ham. ex Sm. [VAL] Lagerstroemia parviflora Roxb. [VAL] Lyonia ovalifolia (Wall.) Drude [VAL] Bombax ceiba L. [VAL] Alnus nepalensis D.Don [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Syzygium cumini (L.) Skeels [VAL] Dalbergia latifolia Roxb.",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Tree id [VAL] Jun.rec_U_1 [VAL] Aln.nep_U_1 [VAL] Pin.rox_L_1 [VAL] Pin.wal_L_3 [VAL] Abi.spe_L_2 [VAL] Aln.nep_U_2 [VAL] Rho.bar_U_1 [VAL] Rho.arb.cin_U_2 [VAL] Rho.arb.cin_L_3 [VAL] Lyo.ova_L_2 [VAL] Lag.par_L_1 [VAL] Rho.arb.arb_U_1 [VAL] Que.lan_L_3 [VAL] Rho.bar_U_3 [VAL] Rho.cam_U_1 [VAL] Dal.lat_U_1 [VAL] Sch.wal_U_2 [VAL] Lyo.ova_L_1 [VAL] Jun.rec_U_3 [VAL] Pie.for_L_2",
+    1
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Latitude [VAL] 27.2115997 [VAL] 28.10507345 [VAL] 27.60790732 [VAL] 28.10190031 [VAL] 28.10493565 [VAL] 27.55020127 [VAL] 27.5371353 [VAL] 27.38103074 [VAL] 28.10698771 [VAL] 27.55455935 [VAL] 27.53425537 [VAL] 28.10481202 [VAL] 27.42848128 [VAL] 27.55462306 [VAL] 27.60827042 [VAL] 27.53168866 [VAL] 27.15999467 [VAL] 28.09769855 [VAL] 28.10350947 [VAL] 27.45571987",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Longitude [VAL] 85.09250491 [VAL] 85.03541015 [VAL] 85.32567319 [VAL] 85.32913199 [VAL] 85.04506501 [VAL] 85.0134592 [VAL] 85.37596218 [VAL] 85.05982144 [VAL] 85.03388381 [VAL] 85.06806336 [VAL] 85.03456785 [VAL] 84.99004369 [VAL] 85.32894189 [VAL] 85.37628019 [VAL] 85.35936166 [VAL] 85.03981694 [VAL] 85.33165863 [VAL] 85.01080868 [VAL] 85.07006899 [VAL] 85.32555576",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Aspect (degree) [VAL] 332.0 [VAL] 286.0 [VAL] 324.0 [VAL] 112.0 [VAL] 306.0 [VAL] 348.0 [VAL] 230.0 [VAL] 298.0 [VAL] 98.0 [VAL] 310.0 [VAL] 190.0 [VAL] 24.0 [VAL] 218.0 [VAL] 110.0 [VAL] 188.0 [VAL] 283.0 [VAL] 300.0 [VAL] 322.0 [VAL] 192.0 [VAL] 86.0",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Slope (degree) [VAL] 45 [VAL] 58 [VAL] 4 [VAL] 22 [VAL] 24 [VAL] 44 [VAL] 10 [VAL] 30 [VAL] 0 [VAL] 16 [VAL] 34 [VAL] 42 [VAL] 36 [VAL] 12 [VAL] 28 [VAL] 40 [VAL] 18 [VAL] 32 [VAL] 26 [VAL] 38",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Tree height (m) [VAL] 6.6 [VAL] 13.1 [VAL] 12.7 [VAL] 14.6 [VAL] 18.3 [VAL] 4.5 [VAL] 4.3 [VAL] 26.1 [VAL] 16.7 [VAL] 11.0 [VAL] 13.3 [VAL] 12.1 [VAL] 16.2 [VAL] 6.3 [VAL] 8.9 [VAL] 7.9 [VAL] 5.7 [VAL] 17.6 [VAL] 14.2 [VAL] 10.1",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Crown base height (m) [VAL] 2.0 [VAL] 1.7 [VAL] 5.5 [VAL] 0.45 [VAL] 4.6 [VAL] 4.5 [VAL] 3.3 [VAL] 0.2 [VAL] 0.4 [VAL] 0.9 [VAL] 1.1 [VAL] 3.7 [VAL] 2.8 [VAL] 7.5 [VAL] 5.1 [VAL] 3.1 [VAL] 3.2 [VAL] 2.2 [VAL] 3.5 [VAL] 2.6",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.579787234 [VAL] 0.408163265 [VAL] 0.344632768 [VAL] 0.334558824 [VAL] 0.351351351 [VAL] 0.485185185 [VAL] 0.586466165 [VAL] 0.62992126 [VAL] 0.485714286 [VAL] 0.539325843 [VAL] 0.622516556 [VAL] 0.566433566 [VAL] 1.173228346 [VAL] 0.617403986 [VAL] 0.758928571 [VAL] 0.488888889 [VAL] 0.372881356 [VAL] 1.027559055 [VAL] 0.561538462 [VAL] 1.121019108",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Wood density (g/cm3) [VAL] 0.437518449 [VAL] 0.751584342 [VAL] 0.540188663 [VAL] 0.254807557 [VAL] 0.506786205 [VAL] 0.616178903 [VAL] 0.549736346 [VAL] 0.592709978 [VAL] 0.507181266 [VAL] 0.469334987 [VAL] 0.380083732 [VAL] 0.584557997 [VAL] 0.446359178 [VAL] 0.377299331 [VAL] 0.429002005 [VAL] 0.320618069 [VAL] 0.518397762 [VAL] 0.563337767 [VAL] 0.367817416 [VAL] 0.758553289",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Wood dry matter content [VAL] 0.6285 [VAL] 0.603655914 [VAL] 0.380327869 [VAL] 0.54133758 [VAL] 0.411497585 [VAL] 0.586141215 [VAL] 0.556751269 [VAL] 0.386444444 [VAL] 0.427733333 [VAL] 0.518923885 [VAL] 0.544421053 [VAL] 0.39 [VAL] 0.432868526 [VAL] 0.494517766 [VAL] 0.677866667 [VAL] 0.540288066 [VAL] 0.531488834 [VAL] 0.641445783 [VAL] 0.495358974 [VAL] 0.494183007",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 45.42404944 [VAL] 102.6159346 [VAL] 139.5114012 [VAL] 74.96399362 [VAL] 52.90826521 [VAL] 104.7166005 [VAL] 99.72801217 [VAL] 70.77113263 [VAL] 45.25236502 [VAL] 104.6874642 [VAL] 67.22883841 [VAL] 111.6976 [VAL] 59.24807995 [VAL] 96.49567222 [VAL] 110.7425263 [VAL] 100.7341901 [VAL] 137.3382899 [VAL] 75.07546236 [VAL] 77.35162307 [VAL] 143.1542708",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Leaf dry matter content [VAL] 0.407830343 [VAL] 0.396105033 [VAL] 0.635248227 [VAL] 0.521520737 [VAL] 0.362399151 [VAL] 0.407023144 [VAL] 0.456329735 [VAL] 0.386850716 [VAL] 0.453843416 [VAL] 0.36488665 [VAL] 0.573486661 [VAL] 0.435266667 [VAL] 0.369607843 [VAL] 0.6816 [VAL] 0.33552868 [VAL] 0.426818099 [VAL] 0.529172749 [VAL] 0.529150943 [VAL] 0.556015625 [VAL] 0.553673469",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Leaf N concentration (%) [VAL] 1.671 [VAL] 1.574 [VAL] 2.593 [VAL] 1.435 [VAL] 1.63 [VAL] 2.185 [VAL] 1.949 [VAL] 0.85 [VAL] 1.72 [VAL] 2.248 [VAL] 2.55 [VAL] 1.84 [VAL] 0.834 [VAL] 1.561 [VAL] 2.03 [VAL] 2.18 [VAL] 1.33 [VAL] 1.62 [VAL] 1.039 [VAL] 2.15",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Leaf P concentration (%) [VAL] 0.056 [VAL] 0.08 [VAL] 0.126 [VAL] 0.125 [VAL] 0.176 [VAL] 0.087 [VAL] 0.091 [VAL] 0.118 [VAL] 0.22 [VAL] 0.082 [VAL] 0.079 [VAL] 0.095 [VAL] 0.165 [VAL] 0.085 [VAL] 0.105 [VAL] 0.193 [VAL] 0.072 [VAL] 0.191 [VAL] 0.238 [VAL] 0.172",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 1802 [VAL] 72 [VAL] 895 [VAL] 1527 [VAL] 390 [VAL] 1372 [VAL] 1380 [VAL] 244 [VAL] 143 [VAL] 62 [VAL] 919 [VAL] 592 [VAL] 1624 [VAL] 1523 [VAL] 1656 [VAL] 580 [VAL] 1334 [VAL] 440 [VAL] 1046 [VAL] 1348",
+    "[ATT] Leaf K concentration (%) [VAL] 0.78 [VAL] 0.59 [VAL] 0.61 [VAL] 0.93 [VAL] 0.85 [VAL] 0.8 [VAL] 1.014 [VAL] 0.43 [VAL] 1.13 [VAL] 0.725 [VAL] 1.07 [VAL] 0.48 [VAL] 0.77 [VAL] 0.29 [VAL] 0.98 [VAL] 1.186 [VAL] 1.2 [VAL] 0.62 [VAL] 0.71 [VAL] 0.697",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Species name [VAL] Quercus lamellosa Sm. [VAL] Pinus wallichiana A.B.Jacks. [VAL] Quercus semecarpifolia Sm. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Rhododendron arboreum Sm. [VAL] Schima wallichii (DC.) Korth. [VAL] Ficus semicordata Buch.-Ham. ex Sm. [VAL] Alnus nepalensis D.Don [VAL] Syzygium cumini (L.) Skeels [VAL] Terminalia alata Roth [VAL] Quercus lanata Sm. [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Dalbergia latifolia Roxb. [VAL] Rhododendron arboreum variety1 [VAL] Pieris formosa (Wall.) D.Don [VAL] Aegle marmelos (L.) Correa [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Rhododendron campanulatum D.Don [VAL] Lagerstroemia parviflora Roxb. [VAL] Dalbergia sissoo DC.",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Tree id [VAL] Dal.lat_L_2 [VAL] Myr.esc_U_1 [VAL] Mal.phi_U_3 [VAL] Lyo.ova_U_1 [VAL] Pie.for_U_3 [VAL] Hal.cor_U_3 [VAL] Lag.par_L_2 [VAL] Rho.arb.cin_L_1 [VAL] Mal.phi_L_1 [VAL] Syz.cum_L_2 [VAL] Dal.lat_U_3 [VAL] Lit.mon_U_2 [VAL] Lyo.ova_L_2 [VAL] Ter.ala_U_1 [VAL] Lag.par_U_2 [VAL] Pin.rox_U_2 [VAL] Pie.for_U_1 [VAL] Dal.sis_U_2 [VAL] Pin.rox_U_3 [VAL] Que.sem_L_1",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Latitude [VAL] 27.45499592 [VAL] 27.57103013 [VAL] 28.10348994 [VAL] 28.10511377 [VAL] 27.15666429 [VAL] 27.43134345 [VAL] 27.60018683 [VAL] 27.61952958 [VAL] 27.61062322 [VAL] 27.59971526 [VAL] 28.10831423 [VAL] 28.11037257 [VAL] 28.10696709 [VAL] 27.55473068 [VAL] 27.53446039 [VAL] 27.70780033 [VAL] 28.10402906 [VAL] 28.1020646 [VAL] 28.1045148 [VAL] 27.74613085",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Longitude [VAL] 85.02654637 [VAL] 85.10641652 [VAL] 85.03981694 [VAL] 85.07140942 [VAL] 85.02435534 [VAL] 85.34964778 [VAL] 85.10718078 [VAL] 85.32604183 [VAL] 85.11397884 [VAL] 85.04674877 [VAL] 85.36056303 [VAL] 85.07108118 [VAL] 84.989997 [VAL] 85.03611406 [VAL] 85.36328296 [VAL] 85.33029187 [VAL] 85.06185179 [VAL] 85.34890959 [VAL] 85.19688559 [VAL] 85.03541015",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Aspect (degree) [VAL] 68.0 [VAL] 220.0 [VAL] 252.0 [VAL] 136.0 [VAL] 242.0 [VAL] 350.0 [VAL] 234.0 [VAL] 188.0 [VAL] 266.0 [VAL] 296.0 [VAL] 116.0 [VAL] 210.0 [VAL] 86.0 [VAL] 168.0 [VAL] 212.0 [VAL] 226.0 [VAL] 240.0 [VAL] 4.0 [VAL] 18.0 [VAL] 228.0",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Slope (degree) [VAL] 24 [VAL] 34 [VAL] 45 [VAL] 42 [VAL] 4 [VAL] 30 [VAL] 40 [VAL] 16 [VAL] 36 [VAL] 20 [VAL] 10 [VAL] 44 [VAL] 18 [VAL] 28 [VAL] 26 [VAL] 14 [VAL] 12 [VAL] 32 [VAL] 0 [VAL] 38",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Tree height (m) [VAL] 10.5 [VAL] 12.9 [VAL] 8.7 [VAL] 7.9 [VAL] 10.1 [VAL] 10.9 [VAL] 8.8 [VAL] 13.5 [VAL] 7.7 [VAL] 4.3 [VAL] 19.7 [VAL] 11.8 [VAL] 16.8 [VAL] 8.9 [VAL] 9.2 [VAL] 8.5 [VAL] 4.1 [VAL] 8.0 [VAL] 8.1 [VAL] 8.4",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Crown base height (m) [VAL] 2.0 [VAL] 7.0 [VAL] 2.8 [VAL] 2.9 [VAL] 2.2 [VAL] 0.73 [VAL] 3.1 [VAL] 0.1 [VAL] 5.3 [VAL] 0.15 [VAL] 1.7 [VAL] 6.2 [VAL] 2.6 [VAL] 0.3 [VAL] 2.5 [VAL] 6.4 [VAL] 3.7 [VAL] 2.1 [VAL] 0.8 [VAL] 1.1",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.434146341 [VAL] 0.579787234 [VAL] 0.74 [VAL] 0.445283019 [VAL] 0.575609756 [VAL] 0.438848921 [VAL] 0.338842975 [VAL] 0.334558824 [VAL] 0.378723404 [VAL] 0.518518519 [VAL] 0.458874459 [VAL] 0.484210526 [VAL] 0.464788732 [VAL] 0.429078014 [VAL] 0.736363636 [VAL] 0.41 [VAL] 0.603053435 [VAL] 0.913043478 [VAL] 0.692307692 [VAL] 0.534722222",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Wood density (g/cm3) [VAL] 0.469334987 [VAL] 0.482317908 [VAL] 0.624438182 [VAL] 0.475289516 [VAL] 0.425789456 [VAL] 0.477783363 [VAL] 0.557631725 [VAL] 0.446359178 [VAL] 0.521143743 [VAL] 0.463610727 [VAL] 0.929425871 [VAL] 0.542173138 [VAL] 0.533408463 [VAL] 0.448866765 [VAL] 0.616121804 [VAL] 0.600081338 [VAL] 0.578114345 [VAL] 0.458131732 [VAL] 0.320771833 [VAL] 0.456525667",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Wood dry matter content [VAL] 0.478626263 [VAL] 0.455780886 [VAL] 0.472040816 [VAL] 0.53489071 [VAL] 0.48858871 [VAL] 0.458076923 [VAL] 0.474963855 [VAL] 0.54133758 [VAL] 0.447102222 [VAL] 0.523555556 [VAL] 0.522306034 [VAL] 0.519910714 [VAL] 0.403656174 [VAL] 0.445936709 [VAL] 0.306129032 [VAL] 0.407263158 [VAL] 0.498176101 [VAL] 0.386444444 [VAL] 0.465141451 [VAL] 0.528343949",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 93.16530265 [VAL] 96.35923352 [VAL] 125.1473019 [VAL] 70.77113263 [VAL] 38.36698991 [VAL] 119.9283825 [VAL] 69.69503186 [VAL] 71.9582395 [VAL] 64.41005885 [VAL] 128.8311718 [VAL] 63.55726897 [VAL] 99.72801217 [VAL] 88.66761493 [VAL] 82.8779776 [VAL] 52.1277729 [VAL] 73.09259812 [VAL] 64.429723 [VAL] 77.35162307 [VAL] 150.3647909 [VAL] 69.58148021",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Leaf dry matter content [VAL] 0.41 [VAL] 0.407830343 [VAL] 0.407023144 [VAL] 0.404590164 [VAL] 0.4892827 [VAL] 0.333781095 [VAL] 0.466445707 [VAL] 0.440824236 [VAL] 0.467985612 [VAL] 0.399923664 [VAL] 0.469509595 [VAL] 0.417734807 [VAL] 0.315186246 [VAL] 0.556015625 [VAL] 0.52579809 [VAL] 0.410334347 [VAL] 0.452777778 [VAL] 0.521520737 [VAL] 0.414956268 [VAL] 0.316763425",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Leaf N concentration (%) [VAL] 1.7 [VAL] 0.937 [VAL] 2.364 [VAL] 1.36 [VAL] 0.953 [VAL] 1.044 [VAL] 1.88 [VAL] 1.949 [VAL] 1.843 [VAL] 1.91 [VAL] 1.33 [VAL] 1.83 [VAL] 1.596 [VAL] 1.61 [VAL] 2.774 [VAL] 2.2 [VAL] 2.148 [VAL] 2.55 [VAL] 1.969 [VAL] 1.706",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Leaf P concentration (%) [VAL] 0.125 [VAL] 0.71 [VAL] 0.077 [VAL] 0.094 [VAL] 0.116 [VAL] 0.073 [VAL] 0.043 [VAL] 0.247 [VAL] 0.121 [VAL] 0.136 [VAL] 0.097 [VAL] 0.199 [VAL] 0.122 [VAL] 0.08 [VAL] 0.232 [VAL] 0.113 [VAL] 0.071 [VAL] 0.104 [VAL] 0.13 [VAL] 0.135",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Annonaceae [VAL] Lauraceae [VAL] Boraginaceae [VAL] Sapotaceae [VAL] Melastomataceae [VAL] Araliaceae [VAL] Rubiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Melastomataceae [VAL] Lauraceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Clusiaceae [VAL] Annonaceae [VAL] Sapotaceae [VAL] Clusiaceae [VAL] Fabaceae [VAL] Fabaceae [VAL] Clusiaceae",
+    "[ATT] Leaf K concentration (%) [VAL] 0.34 [VAL] 0.93 [VAL] 0.7 [VAL] 1.01 [VAL] 0.32 [VAL] 0.74 [VAL] 0.67 [VAL] 1.15 [VAL] 0.87 [VAL] 1.2 [VAL] 0.59 [VAL] 0.697 [VAL] 0.53 [VAL] 0.76 [VAL] 0.62 [VAL] 1.62 [VAL] 0.54 [VAL] 0.6 [VAL] 0.71 [VAL] 1.03",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Species name [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Quercus semecarpifolia Sm. [VAL] Shorea robusta Gaertn. [VAL] Pieris formosa (Wall.) D.Don [VAL] Pinus wallichiana A.B.Jacks. [VAL] Rhododendron arboreum variety1 [VAL] Ficus semicordata Buch.-Ham. ex Sm. [VAL] Quercus lamellosa Sm. [VAL] Aegle marmelos (L.) Correa [VAL] Eurya acuminata DC. [VAL] Rhododendron arboreum Sm. [VAL] Abies spectabilis (D.Don) Mirb. [VAL] Pinus roxburghii Sarg. [VAL] Alnus nepalensis D.Don [VAL] Lyonia ovalifolia (Wall.) Drude [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Syzygium cumini (L.) Skeels [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Dalbergia sissoo DC.",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Tree id [VAL] Rho.arb.cin_L_1 [VAL] Jun.rec_L_3 [VAL] Dal.lat_L_2 [VAL] Rho.bar_U_2 [VAL] Pin.rox_U_2 [VAL] Que.lam_L_2 [VAL] Dal.sis_L_2 [VAL] Abi.spe_L_1 [VAL] Rho.arb.arb_U_2 [VAL] Que.lan_U_1 [VAL] Rho.bar_U_1 [VAL] Syz.cum_U_1 [VAL] Syz.cum_U_2 [VAL] Que.sem_L_2 [VAL] Aln.nep_L_2 [VAL] Lag.par_L_3 [VAL] Rho.arb.var1_L_1 [VAL] Sch.wal_L_2 [VAL] Pie.for_L_2 [VAL] Aln.nep_U_1",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Latitude [VAL] 28.10359312 [VAL] 28.10732508 [VAL] 28.1099492 [VAL] 27.53809696 [VAL] 27.19976647 [VAL] 27.24015777 [VAL] 27.56478972 [VAL] 28.10716289 [VAL] 28.10955333 [VAL] 28.09769855 [VAL] 27.55444192 [VAL] 28.10831423 [VAL] 28.09400439 [VAL] 27.70852326 [VAL] 27.45571987 [VAL] 27.61244721 [VAL] 27.5530025 [VAL] 28.09575303 [VAL] 28.10481202 [VAL] 28.09414227",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Longitude [VAL] 85.01290558 [VAL] 85.01195289 [VAL] 85.00082256 [VAL] 85.01080868 [VAL] 85.37589597 [VAL] 85.37774518 [VAL] 85.03021379 [VAL] 85.0134592 [VAL] 85.33915565 [VAL] 85.06679434 [VAL] 85.02051182 [VAL] 85.03470448 [VAL] 85.35074531 [VAL] 85.0810321 [VAL] 85.36328296 [VAL] 85.08486816 [VAL] 85.08060546 [VAL] 85.10102277 [VAL] 85.06806336 [VAL] 85.07108118",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Aspect (degree) [VAL] 320.0 [VAL] 16.0 [VAL] 268.0 [VAL] 310.0 [VAL] 144.0 [VAL] 210.0 [VAL] 148.0 [VAL] 242.0 [VAL] 206.0 [VAL] 136.0 [VAL] 106.0 [VAL] 110.0 [VAL] 296.0 [VAL] 224.0 [VAL] 218.0 [VAL] 24.0 [VAL] 52.0 [VAL] 322.0 [VAL] 312.0 [VAL] 30.0",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Slope (degree) [VAL] 26 [VAL] 45 [VAL] 4 [VAL] 36 [VAL] 18 [VAL] 12 [VAL] 32 [VAL] 34 [VAL] 30 [VAL] 28 [VAL] 14 [VAL] 22 [VAL] 58 [VAL] 24 [VAL] 44 [VAL] 16 [VAL] 10 [VAL] 38 [VAL] 20 [VAL] 0",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Tree height (m) [VAL] 7.32 [VAL] 13.1 [VAL] 15.3 [VAL] 14.3 [VAL] 14.9 [VAL] 11.9 [VAL] 8.1 [VAL] 7.4 [VAL] 4.5 [VAL] 7.5 [VAL] 4.0 [VAL] 22.9 [VAL] 5.5 [VAL] 8.7 [VAL] 19.7 [VAL] 13.2 [VAL] 15.5 [VAL] 9.9 [VAL] 5.7 [VAL] 11.8",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Crown base height (m) [VAL] 2.5 [VAL] 0.0 [VAL] 0.4 [VAL] 1.2 [VAL] 2.7 [VAL] 6.3 [VAL] 3.6 [VAL] 2.3 [VAL] 0.3 [VAL] 5.2 [VAL] 0.9 [VAL] 1.3 [VAL] 0.25 [VAL] 2.2 [VAL] 5.1 [VAL] 1.7 [VAL] 5.9 [VAL] 2.4 [VAL] 3.1 [VAL] 1.6",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.371621622 [VAL] 0.361344538 [VAL] 0.336170213 [VAL] 0.521052632 [VAL] 0.534722222 [VAL] 0.709923664 [VAL] 1.09047619 [VAL] 0.685714286 [VAL] 0.477876106 [VAL] 0.456410256 [VAL] 0.243816254 [VAL] 0.286516854 [VAL] 0.355677155 [VAL] 0.74 [VAL] 0.481818182 [VAL] 0.651612903 [VAL] 0.422535211 [VAL] 0.394495413 [VAL] 0.327868852 [VAL] 0.686956522",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Wood density (g/cm3) [VAL] 0.414530016 [VAL] 0.491200251 [VAL] 0.510982223 [VAL] 0.448866765 [VAL] 0.581289678 [VAL] 0.61933094 [VAL] 0.803869902 [VAL] 0.528008866 [VAL] 0.233534405 [VAL] 0.595851264 [VAL] 0.410318777 [VAL] 7.044702868 [VAL] 0.34703315 [VAL] 0.26069755 [VAL] 0.528333919 [VAL] 0.477339679 [VAL] 0.411878186 [VAL] 0.45782766 [VAL] 0.657012445 [VAL] 0.549356779",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Wood dry matter content [VAL] 0.384405738 [VAL] 0.53489071 [VAL] 0.466511628 [VAL] 0.544421053 [VAL] 0.524877193 [VAL] 0.51591687 [VAL] 0.445936709 [VAL] 0.407263158 [VAL] 0.528343949 [VAL] 0.666421725 [VAL] 0.432142857 [VAL] 0.435059289 [VAL] 0.510198758 [VAL] 0.403656174 [VAL] 0.450088106 [VAL] 0.598055556 [VAL] 0.473360656 [VAL] 0.303078324 [VAL] 0.479647059 [VAL] 0.516173285",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 104.9206249 [VAL] 68.63739631 [VAL] 61.4453125 [VAL] 70.77113263 [VAL] 90.756218 [VAL] 136.0533972 [VAL] 96.02661796 [VAL] 82.8779776 [VAL] 83.48292452 [VAL] 84.29167267 [VAL] 85.01576763 [VAL] 105.5797156 [VAL] 61.98702042 [VAL] 90.58313821 [VAL] 108.9318881 [VAL] 57.44795225 [VAL] 60.23396417 [VAL] 169.0861141 [VAL] 89.82963424 [VAL] 72.8678118",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Leaf dry matter content [VAL] 0.429204219 [VAL] 0.555166667 [VAL] 0.433667737 [VAL] 0.414956268 [VAL] 0.465456067 [VAL] 0.40744 [VAL] 0.398745318 [VAL] 0.467985612 [VAL] 0.418273381 [VAL] 0.65967509 [VAL] 0.4892827 [VAL] 0.4784689 [VAL] 0.523197832 [VAL] 0.309466019 [VAL] 0.434325452 [VAL] 0.438957476 [VAL] 0.5127 [VAL] 0.582302083 [VAL] 0.442131696 [VAL] 0.36488665",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Leaf N concentration (%) [VAL] 1.301 [VAL] 1.556 [VAL] 1.554 [VAL] 2.305 [VAL] 0.885 [VAL] 1.99 [VAL] 1.46 [VAL] 1.67 [VAL] 1.506 [VAL] 2.18 [VAL] 1.84 [VAL] 2.55 [VAL] 2.638 [VAL] 2.29 [VAL] 0.81 [VAL] 1.82 [VAL] 1.478 [VAL] 1.65 [VAL] 2.59 [VAL] 0.96",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Leaf P concentration (%) [VAL] 0.084 [VAL] 0.224 [VAL] 0.175 [VAL] 0.183 [VAL] 0.138 [VAL] 0.128 [VAL] 0.094 [VAL] 0.192 [VAL] 0.134 [VAL] 0.069 [VAL] 0.141 [VAL] 0.26 [VAL] 0.088 [VAL] 0.143 [VAL] 0.108 [VAL] 0.212 [VAL] 0.122 [VAL] 0.3 [VAL] 0.29 [VAL] 0.132",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Pouteria [VAL] Chrysochlamys [VAL] Unonopsis [VAL] Protium [VAL] Miconia [VAL] Guatteria [VAL] Dendropanax [VAL] Ardisia [VAL] Sapium [VAL] Guatteria [VAL] Ardisia [VAL] Dendropanax [VAL] Pouteria [VAL] Dendropanax [VAL] Miconia [VAL] Chrysochlamys [VAL] Guatteria [VAL] Ardisia [VAL] Faramea [VAL] Garcinia",
+    "[ATT] Leaf K concentration (%) [VAL] 0.62 [VAL] 0.725 [VAL] 0.555 [VAL] 0.38 [VAL] 0.83 [VAL] 0.71 [VAL] 0.58 [VAL] 0.87 [VAL] 0.78 [VAL] 1.41 [VAL] 0.91 [VAL] 0.5 [VAL] 1.51 [VAL] 0.29 [VAL] 1.06 [VAL] 1.34 [VAL] 0.42 [VAL] 0.51 [VAL] 0.76 [VAL] 0.33",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Species name [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Eurya acuminata DC. [VAL] Pieris formosa (Wall.) D.Don [VAL] Schima wallichii (DC.) Korth. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Rhododendron campanulatum D.Don [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Dalbergia sissoo DC. [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Alnus nepalensis D.Don [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Abies spectabilis (D.Don) Mirb. [VAL] Terminalia alata Roth [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Quercus semecarpifolia Sm. [VAL] Syzygium cumini (L.) Skeels [VAL] Rhododendron arboreum variety1 [VAL] Rhododendron arboreum Sm. [VAL] Dalbergia latifolia Roxb.",
+    1
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Tree id [VAL] Tsu.dum_U_1 [VAL] Myr.esc_U_2 [VAL] Lag.par_L_2 [VAL] Eur.acu_L_2 [VAL] Ter.ala_L_2 [VAL] Pie.for_U_3 [VAL] Dal.lat_U_3 [VAL] Jun.rec_U_1 [VAL] Sho.rob_L_2 [VAL] Rho.bar_U_1 [VAL] Que.sem_U_3 [VAL] Aeg.mar_L_2 [VAL] Rho.arb.cin_L_3 [VAL] Hal.cor_U_3 [VAL] Lit.mon_U_3 [VAL] Aln.nep_L_2 [VAL] Sch.wal_U_1 [VAL] Aln.nep_U_1 [VAL] Lag.par_L_3 [VAL] Dal.lat_U_1",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Latitude [VAL] 27.55397279 [VAL] 28.09597716 [VAL] 27.55148915 [VAL] 28.10698771 [VAL] 28.10938091 [VAL] 28.10350947 [VAL] 27.16661378 [VAL] 28.10511377 [VAL] 28.1020646 [VAL] 27.53752607 [VAL] 27.61952958 [VAL] 28.10493431 [VAL] 27.57076317 [VAL] 28.09769855 [VAL] 27.74642883 [VAL] 27.2408072 [VAL] 27.56469115 [VAL] 27.38103074 [VAL] 28.10339154 [VAL] 27.38128144",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Longitude [VAL] 85.06681538 [VAL] 85.33915565 [VAL] 84.98423402 [VAL] 85.06476056 [VAL] 85.11294317 [VAL] 85.10718078 [VAL] 84.989997 [VAL] 85.06055519 [VAL] 85.32744622 [VAL] 85.10641652 [VAL] 85.03456785 [VAL] 85.04676076 [VAL] 85.3634216 [VAL] 85.15781972 [VAL] 85.33156727 [VAL] 85.04506501 [VAL] 85.32913199 [VAL] 85.32722116 [VAL] 85.02050889 [VAL] 85.05982144",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Aspect (degree) [VAL] 266.0 [VAL] 154.0 [VAL] 144.0 [VAL] 212.0 [VAL] 284.0 [VAL] 106.0 [VAL] 130.0 [VAL] 182.0 [VAL] 228.0 [VAL] 86.0 [VAL] 198.0 [VAL] 52.0 [VAL] 140.0 [VAL] 16.0 [VAL] 120.0 [VAL] 283.0 [VAL] 242.0 [VAL] 270.0 [VAL] 210.0 [VAL] 184.0",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Slope (degree) [VAL] 24 [VAL] 40 [VAL] 58 [VAL] 32 [VAL] 12 [VAL] 16 [VAL] 4 [VAL] 26 [VAL] 38 [VAL] 14 [VAL] 42 [VAL] 28 [VAL] 10 [VAL] 20 [VAL] 22 [VAL] 44 [VAL] 45 [VAL] 30 [VAL] 0 [VAL] 18",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Tree height (m) [VAL] 7.4 [VAL] 7.2 [VAL] 7.7 [VAL] 9.4 [VAL] 15.3 [VAL] 5.2 [VAL] 11.9 [VAL] 5.5 [VAL] 6.6 [VAL] 4.3 [VAL] 9.8 [VAL] 14.9 [VAL] 7.5 [VAL] 15.5 [VAL] 12.2 [VAL] 18.9 [VAL] 4.7 [VAL] 6.9 [VAL] 26.1 [VAL] 8.5",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Crown base height (m) [VAL] 5.4 [VAL] 4.6 [VAL] 5.5 [VAL] 3.1 [VAL] 1.9 [VAL] 1.4 [VAL] 2.6 [VAL] 5.0 [VAL] 2.7 [VAL] 3.9 [VAL] 3.0 [VAL] 0.6 [VAL] 0.2 [VAL] 1.2 [VAL] 2.3 [VAL] 0.45 [VAL] 2.8 [VAL] 6.5 [VAL] 1.5 [VAL] 0.25",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.608108108 [VAL] 0.406896552 [VAL] 0.334558824 [VAL] 0.336134454 [VAL] 0.630769231 [VAL] 0.603053435 [VAL] 0.405405405 [VAL] 0.365517241 [VAL] 0.46812749 [VAL] 0.528571429 [VAL] 1.209677419 [VAL] 0.270408163 [VAL] 0.338888889 [VAL] 0.410377358 [VAL] 0.478632479 [VAL] 0.711538462 [VAL] 0.363128492 [VAL] 0.379464286 [VAL] 0.74 [VAL] 0.685714286",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Wood density (g/cm3) [VAL] 0.446359178 [VAL] 0.679236351 [VAL] 0.254807557 [VAL] 0.747222663 [VAL] 0.648450101 [VAL] 0.533097974 [VAL] 0.517157132 [VAL] 0.581289678 [VAL] 0.599471458 [VAL] 0.528333919 [VAL] 0.521143743 [VAL] 0.546371702 [VAL] 0.554959231 [VAL] 0.350454958 [VAL] 0.582913319 [VAL] 0.589174325 [VAL] 0.492899557 [VAL] 0.540744879 [VAL] 0.480434808 [VAL] 0.549356779",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Wood dry matter content [VAL] 0.347538803 [VAL] 0.384749164 [VAL] 0.472857143 [VAL] 0.474963855 [VAL] 0.464421134 [VAL] 0.544 [VAL] 0.419513514 [VAL] 0.271342282 [VAL] 0.531488834 [VAL] 0.501356784 [VAL] 0.432142857 [VAL] 0.495358974 [VAL] 0.492557377 [VAL] 0.556751269 [VAL] 0.450809595 [VAL] 0.54133758 [VAL] 0.540288066 [VAL] 0.307925072 [VAL] 0.306129032 [VAL] 0.320443623",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 169.0861141 [VAL] 42.15526518 [VAL] 68.92187849 [VAL] 38.36698991 [VAL] 38.08871609 [VAL] 68.41466262 [VAL] 72.61538462 [VAL] 77.21972031 [VAL] 102.8488372 [VAL] 130.2916657 [VAL] 57.44795225 [VAL] 131.7786867 [VAL] 52.85055695 [VAL] 101.7742071 [VAL] 77.35162307 [VAL] 143.1542708 [VAL] 106.9581 [VAL] 75.85323077 [VAL] 83.07502873 [VAL] 52.90826521",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Leaf dry matter content [VAL] 0.434325452 [VAL] 0.398745318 [VAL] 0.443963636 [VAL] 0.368805704 [VAL] 0.51930131 [VAL] 0.539292237 [VAL] 0.451890726 [VAL] 0.522566845 [VAL] 0.409511229 [VAL] 0.514860014 [VAL] 0.4292891 [VAL] 0.314208515 [VAL] 0.453843416 [VAL] 0.318930041 [VAL] 0.424046365 [VAL] 0.427493713 [VAL] 0.396105033 [VAL] 0.433667737 [VAL] 0.46127451 [VAL] 0.436886492",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Leaf N concentration (%) [VAL] 1.354 [VAL] 1.18 [VAL] 2.723 [VAL] 1.478 [VAL] 3.09 [VAL] 1.063 [VAL] 2.58 [VAL] 0.953 [VAL] 1.969 [VAL] 2.205 [VAL] 1.42 [VAL] 1.344 [VAL] 2.29 [VAL] 1.15 [VAL] 1.337 [VAL] 1.408 [VAL] 2.2 [VAL] 2.55 [VAL] 1.039 [VAL] 2.293",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Leaf P concentration (%) [VAL] 0.057 [VAL] 0.116 [VAL] 0.097 [VAL] 0.166 [VAL] 0.067 [VAL] 0.106 [VAL] 0.18 [VAL] 0.176 [VAL] 0.064 [VAL] 0.101 [VAL] 0.102 [VAL] 0.075 [VAL] 0.071 [VAL] 0.214 [VAL] 0.093 [VAL] 0.12 [VAL] 0.26 [VAL] 0.085 [VAL] 0.105 [VAL] 0.077",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Pouteria triplarifolia [VAL] Inga skutchii [VAL] Chrysochlamys skutchii [VAL] Pouteria subrotata [VAL] Miconia dissitinervia [VAL] Faramea permagnifolia [VAL] Sapium allenii [VAL] Cordia liesneri [VAL] Guatteria chiriquiensis [VAL] Sapium glandulosum [VAL] Unonopsis theobromifolia [VAL] Dendropanax arboreus [VAL] Guatteria rostrata [VAL] Garcinia aguilarii [VAL] Pouteria torta [VAL] Protium pecuniosum [VAL] Miconia trinervia [VAL] Faramea occidentalis [VAL] Miconia donaeana [VAL] Guatteria amplifolia",
+    "[ATT] Leaf K concentration (%) [VAL] 1.18 [VAL] 0.697 [VAL] 1.09 [VAL] 0.88 [VAL] 0.77 [VAL] 0.94 [VAL] 0.54 [VAL] 0.55 [VAL] 1.62 [VAL] 0.44 [VAL] 0.58 [VAL] 0.45 [VAL] 0.82 [VAL] 0.91 [VAL] 1.05 [VAL] 0.97 [VAL] 0.89 [VAL] 0.34 [VAL] 0.53 [VAL] 1.41",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Species name [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Pieris formosa (Wall.) D.Don [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Lagerstroemia parviflora Roxb. [VAL] Eurya acuminata DC. [VAL] Rhododendron arboreum variety1 [VAL] Shorea robusta Gaertn. [VAL] Aegle marmelos (L.) Correa [VAL] Dalbergia sissoo DC. [VAL] Abies spectabilis (D.Don) Mirb. [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Rhododendron campanulatum D.Don [VAL] Ficus semicordata Buch.-Ham. ex Sm. [VAL] Rhododendron arboreum Sm. [VAL] Lyonia ovalifolia (Wall.) Drude [VAL] Pinus roxburghii Sarg. [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Schima wallichii (DC.) Korth. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl.",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Tree id [VAL] Sho.rob_U_1 [VAL] Rho.cam_L_3 [VAL] Ter.ala_U_2 [VAL] Lit.mon_U_2 [VAL] Aln.nep_U_1 [VAL] Tsu.dum_U_1 [VAL] Dal.lat_U_1 [VAL] Ter.ala_U_3 [VAL] Hal.cor_U_2 [VAL] Sho.rob_L_2 [VAL] Jun.rec_U_3 [VAL] Aeg.mar_L_2 [VAL] Que.lan_U_3 [VAL] Que.lan_L_1 [VAL] Lag.par_L_2 [VAL] Rho.arb.cin_U_1 [VAL] Tsu.dum_L_3 [VAL] Jun.rec_L_1 [VAL] Hal.cor_L_2 [VAL] Rho.cam_U_3",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Latitude [VAL] 27.15697006 [VAL] 27.2416148 [VAL] 27.5530025 [VAL] 27.16534149 [VAL] 28.10341283 [VAL] 27.60018683 [VAL] 27.53168866 [VAL] 27.70787501 [VAL] 28.10442721 [VAL] 28.10567217 [VAL] 28.09120534 [VAL] 27.53210004 [VAL] 28.10927605 [VAL] 27.19115205 [VAL] 27.61062322 [VAL] 28.10728099 [VAL] 27.55311356 [VAL] 27.2408072 [VAL] 27.19249207 [VAL] 28.10686592",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Longitude [VAL] 85.01619682 [VAL] 85.32828533 [VAL] 85.07794303 [VAL] 85.32744622 [VAL] 85.01195289 [VAL] 85.37615438 [VAL] 85.03930262 [VAL] 84.99018618 [VAL] 85.32899586 [VAL] 85.07140942 [VAL] 85.06456266 [VAL] 85.03611406 [VAL] 85.03631481 [VAL] 85.09274488 [VAL] 85.34942416 [VAL] 85.32469729 [VAL] 84.989997 [VAL] 85.03420643 [VAL] 85.10088095 [VAL] 85.37596218",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Aspect (degree) [VAL] 270.0 [VAL] 332.0 [VAL] 242.0 [VAL] 20.0 [VAL] 302.0 [VAL] 330.0 [VAL] 138.0 [VAL] 144.0 [VAL] 52.0 [VAL] 334.0 [VAL] 288.0 [VAL] 176.0 [VAL] 116.0 [VAL] 198.0 [VAL] 284.0 [VAL] 224.0 [VAL] 350.0 [VAL] 238.0 [VAL] 340.0 [VAL] 268.0",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Slope (degree) [VAL] 12 [VAL] 4 [VAL] 20 [VAL] 42 [VAL] 38 [VAL] 45 [VAL] 22 [VAL] 30 [VAL] 28 [VAL] 32 [VAL] 10 [VAL] 36 [VAL] 18 [VAL] 44 [VAL] 24 [VAL] 14 [VAL] 16 [VAL] 26 [VAL] 58 [VAL] 34",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Tree height (m) [VAL] 6.4 [VAL] 15.5 [VAL] 22.9 [VAL] 4.6 [VAL] 8.5 [VAL] 12.3 [VAL] 12.1 [VAL] 14.5 [VAL] 19.7 [VAL] 14.3 [VAL] 13.1 [VAL] 11.0 [VAL] 8.2 [VAL] 4.2 [VAL] 13.8 [VAL] 9.4 [VAL] 9.6 [VAL] 15.0 [VAL] 16.2 [VAL] 6.9",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Crown base height (m) [VAL] 3.5 [VAL] 0.15 [VAL] 2.3 [VAL] 2.0 [VAL] 0.7 [VAL] 0.45 [VAL] 2.1 [VAL] 6.5 [VAL] 7.0 [VAL] 6.0 [VAL] 3.2 [VAL] 0.2 [VAL] 2.4 [VAL] 6.2 [VAL] 0.6 [VAL] 3.6 [VAL] 0.73 [VAL] 5.1 [VAL] 3.3 [VAL] 2.6",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.507352941 [VAL] 0.296153846 [VAL] 0.987261146 [VAL] 0.673333333 [VAL] 0.673913043 [VAL] 0.345454545 [VAL] 0.603053435 [VAL] 0.394495413 [VAL] 0.46812749 [VAL] 0.448087432 [VAL] 0.471875 [VAL] 0.455555556 [VAL] 0.74 [VAL] 0.355677155 [VAL] 0.379464286 [VAL] 0.477876106 [VAL] 0.363128492 [VAL] 0.649056604 [VAL] 0.205426357 [VAL] 0.338888889",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Wood density (g/cm3) [VAL] 0.653539715 [VAL] 0.623096384 [VAL] 0.679236351 [VAL] 0.503509185 [VAL] 0.518262987 [VAL] 0.528433281 [VAL] 0.299205032 [VAL] 0.463828733 [VAL] 0.414530016 [VAL] 0.592709978 [VAL] 0.374206398 [VAL] 0.287229454 [VAL] 0.437518449 [VAL] 0.623712481 [VAL] 0.616121804 [VAL] 0.452119386 [VAL] 0.518397762 [VAL] 0.543399175 [VAL] 0.389328103 [VAL] 0.554902068",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Wood dry matter content [VAL] 0.472191489 [VAL] 0.507488038 [VAL] 0.386444444 [VAL] 0.403656174 [VAL] 0.362955975 [VAL] 0.229635036 [VAL] 0.414795082 [VAL] 0.472040816 [VAL] 0.303078324 [VAL] 0.397149362 [VAL] 0.422393617 [VAL] 0.277949527 [VAL] 0.445936709 [VAL] 0.411497585 [VAL] 0.475462185 [VAL] 0.509547325 [VAL] 0.544 [VAL] 0.432557781 [VAL] 0.514776119 [VAL] 0.527379095",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 59.24807995 [VAL] 111.6976 [VAL] 172.5474923 [VAL] 150.9569663 [VAL] 78.4622287 [VAL] 107.4149281 [VAL] 66.55395361 [VAL] 54.82476444 [VAL] 119.9283825 [VAL] 43.15409139 [VAL] 68.63739631 [VAL] 63.55726897 [VAL] 84.99569675 [VAL] 94.71300799 [VAL] 141.2383872 [VAL] 67.22883841 [VAL] 143.1542708 [VAL] 68.79541526 [VAL] 113.6114455 [VAL] 35.85157637",
+    1
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Leaf dry matter content [VAL] 0.553673469 [VAL] 0.440499671 [VAL] 0.548282695 [VAL] 0.394444444 [VAL] 0.33552868 [VAL] 0.466949666 [VAL] 0.439497569 [VAL] 0.331005025 [VAL] 0.429285714 [VAL] 0.587047619 [VAL] 0.478987854 [VAL] 0.451890726 [VAL] 0.314208515 [VAL] 0.398948339 [VAL] 0.40744 [VAL] 0.411838317 [VAL] 0.484166667 [VAL] 0.430239044 [VAL] 0.386850716 [VAL] 0.531877395",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Leaf N concentration (%) [VAL] 1.18 [VAL] 2.49 [VAL] 1.673 [VAL] 2.248 [VAL] 0.96 [VAL] 0.81 [VAL] 1.85 [VAL] 1.24 [VAL] 2.638 [VAL] 1.67 [VAL] 1.722 [VAL] 1.337 [VAL] 1.254 [VAL] 2.03 [VAL] 1.596 [VAL] 1.958 [VAL] 1.7 [VAL] 1.534 [VAL] 1.871 [VAL] 0.71",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Leaf P concentration (%) [VAL] 0.084 [VAL] 0.036 [VAL] 0.073 [VAL] 0.116 [VAL] 0.183 [VAL] 0.166 [VAL] 0.082 [VAL] 0.121 [VAL] 0.24 [VAL] 0.224 [VAL] 0.171 [VAL] 0.134 [VAL] 0.048 [VAL] 0.11 [VAL] 0.296 [VAL] 0.05 [VAL] 0.26 [VAL] 0.165 [VAL] 0.104 [VAL] 0.128",
+    0
+  ],
+  [
+    "[ATT] Leaf_Area [VAL] 87.82 [VAL] 70.88 [VAL] 121.27 [VAL] 177.15 [VAL] 96.83 [VAL] 137.99 [VAL] 216.04 [VAL] 157.82 [VAL] 97.93 [VAL] 236.44 [VAL] 99.08 [VAL] 178.46 [VAL] 146.31 [VAL] 119.52 [VAL] 135.5 [VAL] 104.65 [VAL] 176.91 [VAL] 71.48 [VAL] 133.97 [VAL] 116.38",
+    "[ATT] Leaf K concentration (%) [VAL] 0.39 [VAL] 0.61 [VAL] 0.59 [VAL] 0.89 [VAL] 0.905 [VAL] 1.05 [VAL] 0.697 [VAL] 0.94 [VAL] 0.4 [VAL] 0.77 [VAL] 0.7 [VAL] 1.34 [VAL] 0.42 [VAL] 0.86 [VAL] 1.22 [VAL] 0.34 [VAL] 0.79 [VAL] 0.71 [VAL] 0.72 [VAL] 0.87",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Species name [VAL] Aegle marmelos (L.) Correa [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Abies spectabilis (D.Don) Mirb. [VAL] Syzygium cumini (L.) Skeels [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Schima wallichii (DC.) Korth. [VAL] Dalbergia sissoo DC. [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Pieris formosa (Wall.) D.Don [VAL] Rhododendron arboreum Sm. [VAL] Quercus lanata Sm. [VAL] Pinus roxburghii Sarg. [VAL] Lyonia ovalifolia (Wall.) Drude [VAL] Pinus wallichiana A.B.Jacks. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Rhododendron arboreum variety1 [VAL] Eurya acuminata DC. [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Rhododendron campanulatum D.Don [VAL] Terminalia alata Roth",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Tree id [VAL] Lyo.ova_L_2 [VAL] Lyo.ova_L_3 [VAL] Ter.ala_L_1 [VAL] Que.lan_U_3 [VAL] Jun.rec_L_2 [VAL] Aeg.mar_L_2 [VAL] Lit.mon_L_1 [VAL] Lit.mon_U_1 [VAL] Rho.bar_U_3 [VAL] Tsu.dum_U_2 [VAL] Abi.spe_U_1 [VAL] Rho.arb.arb_U_1 [VAL] Tsu.dum_U_1 [VAL] Lit.mon_L_2 [VAL] Lag.par_U_2 [VAL] Aln.nep_U_1 [VAL] Sho.rob_L_1 [VAL] Dal.lat_U_3 [VAL] Dal.lat_L_2 [VAL] Que.lan_U_2",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Latitude [VAL] 27.35341941 [VAL] 27.5993483 [VAL] 27.53790845 [VAL] 27.55462306 [VAL] 27.17931773 [VAL] 28.10831423 [VAL] 28.09472859 [VAL] 27.16100503 [VAL] 28.10567217 [VAL] 27.16696624 [VAL] 27.53589269 [VAL] 28.10511377 [VAL] 27.59971526 [VAL] 27.56478972 [VAL] 27.55020127 [VAL] 27.55397279 [VAL] 28.09716596 [VAL] 28.10507345 [VAL] 27.53699675 [VAL] 27.56393745",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Longitude [VAL] 85.11223633 [VAL] 85.03661513 [VAL] 85.1147022 [VAL] 85.0929743 [VAL] 85.09274488 [VAL] 85.36923277 [VAL] 85.3334718 [VAL] 85.33365713 [VAL] 85.04850042 [VAL] 85.01618064 [VAL] 85.0426983 [VAL] 85.3767707 [VAL] 85.03420643 [VAL] 85.21038364 [VAL] 85.35014173 [VAL] 85.04506501 [VAL] 85.10054047 [VAL] 85.35086878 [VAL] 85.06476056 [VAL] 85.02087409",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Aspect (degree) [VAL] 154.0 [VAL] 248.0 [VAL] 300.0 [VAL] 238.0 [VAL] 316.0 [VAL] 168.0 [VAL] 192.0 [VAL] 252.0 [VAL] 224.0 [VAL] 190.0 [VAL] 138.0 [VAL] 86.0 [VAL] 16.0 [VAL] 204.0 [VAL] 22.0 [VAL] 210.0 [VAL] 208.0 [VAL] 312.0 [VAL] 32.0 [VAL] 24.0",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Slope (degree) [VAL] 10 [VAL] 24 [VAL] 16 [VAL] 42 [VAL] 22 [VAL] 14 [VAL] 18 [VAL] 38 [VAL] 45 [VAL] 34 [VAL] 0 [VAL] 20 [VAL] 4 [VAL] 32 [VAL] 12 [VAL] 58 [VAL] 44 [VAL] 26 [VAL] 28 [VAL] 30",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Tree height (m) [VAL] 11.9 [VAL] 8.0 [VAL] 9.0 [VAL] 16.1 [VAL] 13.1 [VAL] 5.1 [VAL] 12.3 [VAL] 7.7 [VAL] 5.2 [VAL] 5.4 [VAL] 5.7 [VAL] 4.2 [VAL] 11.2 [VAL] 3.8 [VAL] 11.0 [VAL] 9.6 [VAL] 9.9 [VAL] 9.2 [VAL] 6.3 [VAL] 16.8",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Crown base height (m) [VAL] 1.5 [VAL] 0.3 [VAL] 6.4 [VAL] 0.25 [VAL] 3.1 [VAL] 2.6 [VAL] 5.1 [VAL] 3.0 [VAL] 0.1 [VAL] 1.7 [VAL] 5.2 [VAL] 4.5 [VAL] 4.2 [VAL] 0.7 [VAL] 5.4 [VAL] 5.3 [VAL] 0.15 [VAL] 8.6 [VAL] 6.3 [VAL] 7.5",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.521052632 [VAL] 0.853658537 [VAL] 0.710638298 [VAL] 0.351351351 [VAL] 1.121019108 [VAL] 0.345454545 [VAL] 0.456410256 [VAL] 0.507352941 [VAL] 0.736842105 [VAL] 0.338888889 [VAL] 0.415492958 [VAL] 0.355677155 [VAL] 0.485185185 [VAL] 0.518518519 [VAL] 0.608695652 [VAL] 0.299212598 [VAL] 0.556451613 [VAL] 0.338842975 [VAL] 0.561538462 [VAL] 0.54",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Wood density (g/cm3) [VAL] 0.440230033 [VAL] 0.233534405 [VAL] 0.417615251 [VAL] 0.648450101 [VAL] 0.477339679 [VAL] 0.482317908 [VAL] 0.54282086 [VAL] 0.463610727 [VAL] 0.429002005 [VAL] 0.43904402 [VAL] 0.617475285 [VAL] 0.410318777 [VAL] 0.571549404 [VAL] 0.510982223 [VAL] 0.519197917 [VAL] 0.581289678 [VAL] 0.517157132 [VAL] 0.327802763 [VAL] 0.637575297 [VAL] 0.469334987",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Wood dry matter content [VAL] 0.463870968 [VAL] 0.455590551 [VAL] 0.514422111 [VAL] 0.280771429 [VAL] 0.465141451 [VAL] 0.419466667 [VAL] 0.277949527 [VAL] 0.271342282 [VAL] 0.435059289 [VAL] 0.540288066 [VAL] 0.518727273 [VAL] 0.522306034 [VAL] 0.362955975 [VAL] 0.441294118 [VAL] 0.48563745 [VAL] 0.271312741 [VAL] 0.510198758 [VAL] 0.422393617 [VAL] 0.407263158 [VAL] 0.455780886",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 79.4453404 [VAL] 47.29945499 [VAL] 64.41005885 [VAL] 143.1542708 [VAL] 81.03798354 [VAL] 178.5083586 [VAL] 139.6988482 [VAL] 132.2938686 [VAL] 68.79541526 [VAL] 32.76821572 [VAL] 77.21972031 [VAL] 136.0533972 [VAL] 110.8352297 [VAL] 113.674323 [VAL] 48.72169371 [VAL] 29.51732257 [VAL] 54.82476444 [VAL] 63.55726897 [VAL] 46.37668183 [VAL] 74.96399362",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Leaf dry matter content [VAL] 0.521520737 [VAL] 0.417382629 [VAL] 0.414996121 [VAL] 0.478987854 [VAL] 0.36488665 [VAL] 0.429204219 [VAL] 0.434732901 [VAL] 0.417734807 [VAL] 0.508073394 [VAL] 0.430239044 [VAL] 0.320037106 [VAL] 0.539292237 [VAL] 0.309466019 [VAL] 0.38678744 [VAL] 0.65967509 [VAL] 0.41 [VAL] 0.399923664 [VAL] 0.463997577 [VAL] 0.376428571 [VAL] 0.582302083",
+    1
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Leaf N concentration (%) [VAL] 1.62 [VAL] 1.907 [VAL] 1.72 [VAL] 1.063 [VAL] 1.125 [VAL] 1.669 [VAL] 1.632 [VAL] 1.24 [VAL] 2.291 [VAL] 2.637 [VAL] 3.09 [VAL] 1.574 [VAL] 2.47 [VAL] 2.29 [VAL] 1.29 [VAL] 1.502 [VAL] 2.774 [VAL] 1.88 [VAL] 2.61 [VAL] 1.917",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Leaf P concentration (%) [VAL] 0.088 [VAL] 0.074 [VAL] 0.121 [VAL] 0.118 [VAL] 0.192 [VAL] 0.05 [VAL] 0.132 [VAL] 0.122 [VAL] 0.212 [VAL] 0.068 [VAL] 0.048 [VAL] 0.061 [VAL] 0.18 [VAL] 0.12 [VAL] 0.071 [VAL] 0.1 [VAL] 0.148 [VAL] 0.072 [VAL] 0.191 [VAL] 0.102",
+    0
+  ],
+  [
+    "[ATT] Leaf_dry_matter [VAL] 404.78 [VAL] 379.55 [VAL] 332.96 [VAL] 220.63 [VAL] 343.91 [VAL] 414.04 [VAL] 342.2 [VAL] 428.96 [VAL] 236.37 [VAL] 412.42 [VAL] 424.21 [VAL] 309.96 [VAL] 254.65 [VAL] 318.27 [VAL] 398.99 [VAL] 420.2 [VAL] 445.98 [VAL] 275.41 [VAL] 368.08 [VAL] 283.92",
+    "[ATT] Leaf K concentration (%) [VAL] 0.88 [VAL] 1.58 [VAL] 0.4148 [VAL] 0.55 [VAL] 0.71 [VAL] 1.62 [VAL] 0.58 [VAL] 0.63 [VAL] 1.2 [VAL] 1.186 [VAL] 1.01 [VAL] 0.6 [VAL] 0.73 [VAL] 0.98 [VAL] 0.74 [VAL] 1.39 [VAL] 0.69 [VAL] 0.54 [VAL] 0.52 [VAL] 1.18",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Species name [VAL] Dalbergia latifolia Roxb. [VAL] Alnus nepalensis D.Don [VAL] Quercus semecarpifolia Sm. [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Dalbergia sissoo DC. [VAL] Pinus roxburghii Sarg. [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Aegle marmelos (L.) Correa [VAL] Quercus lamellosa Sm. [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Lagerstroemia parviflora Roxb. [VAL] Lyonia ovalifolia (Wall.) Drude [VAL] Pinus wallichiana A.B.Jacks. [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Shorea robusta Gaertn. [VAL] Rhododendron campanulatum D.Don",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Tree id [VAL] Myr.esc_L_2 [VAL] Rho.arb.cin_L_1 [VAL] Tsu.dum_U_3 [VAL] Fic.sem_U_3 [VAL] Rho.cam_L_1 [VAL] Que.sem_L_3 [VAL] Ter.ala_L_1 [VAL] Hal.cor_U_1 [VAL] Lag.par_L_1 [VAL] Eur.acu_L_3 [VAL] Lag.par_L_2 [VAL] Rho.arb.cin_L_2 [VAL] Lit.mon_L_1 [VAL] Que.sem_U_2 [VAL] Fic.sem_L_2 [VAL] Pin.rox_L_2 [VAL] Aln.nep_U_1 [VAL] Que.sem_U_3 [VAL] Rho.cam_U_3 [VAL] Syz.cum_U_3",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Latitude [VAL] 28.10696709 [VAL] 27.60790732 [VAL] 27.15640889 [VAL] 28.09120534 [VAL] 27.57084916 [VAL] 28.10631649 [VAL] 27.53746538 [VAL] 27.55148915 [VAL] 27.19249207 [VAL] 27.1842514 [VAL] 27.60788787 [VAL] 28.00245591 [VAL] 27.16534149 [VAL] 27.57076317 [VAL] 28.10190031 [VAL] 27.38103074 [VAL] 28.10359312 [VAL] 27.61244721 [VAL] 27.60780657 [VAL] 27.5993483",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Longitude [VAL] 85.08060546 [VAL] 85.05782085 [VAL] 85.3399423 [VAL] 85.02051182 [VAL] 85.36209131 [VAL] 85.33156727 [VAL] 85.06297236 [VAL] 85.0426983 [VAL] 85.07128218 [VAL] 85.09250491 [VAL] 85.07140942 [VAL] 85.37774518 [VAL] 85.36056303 [VAL] 85.06153964 [VAL] 85.00082256 [VAL] 85.03999438 [VAL] 85.01583849 [VAL] 85.21055882 [VAL] 85.03611406 [VAL] 85.37589597",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Aspect (degree) [VAL] 24.0 [VAL] 332.0 [VAL] 220.0 [VAL] 284.0 [VAL] 272.0 [VAL] 218.0 [VAL] 266.0 [VAL] 254.0 [VAL] 296.0 [VAL] 32.0 [VAL] 86.0 [VAL] 202.0 [VAL] 268.0 [VAL] 212.0 [VAL] 126.0 [VAL] 262.0 [VAL] 112.0 [VAL] 242.0 [VAL] 340.0 [VAL] 30.0",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Slope (degree) [VAL] 20 [VAL] 24 [VAL] 18 [VAL] 34 [VAL] 22 [VAL] 4 [VAL] 38 [VAL] 58 [VAL] 36 [VAL] 40 [VAL] 26 [VAL] 42 [VAL] 0 [VAL] 32 [VAL] 30 [VAL] 44 [VAL] 14 [VAL] 12 [VAL] 45 [VAL] 28",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Tree height (m) [VAL] 18.9 [VAL] 14.9 [VAL] 4.3 [VAL] 12.1 [VAL] 5.2 [VAL] 13.2 [VAL] 9.4 [VAL] 11.2 [VAL] 5.5 [VAL] 5.1 [VAL] 9.2 [VAL] 9.1 [VAL] 11.9 [VAL] 3.8 [VAL] 8.7 [VAL] 7.5 [VAL] 15.0 [VAL] 5.3 [VAL] 4.4 [VAL] 6.1",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Crown base height (m) [VAL] 0.25 [VAL] 0.0 [VAL] 5.7 [VAL] 6.5 [VAL] 5.2 [VAL] 5.0 [VAL] 0.1 [VAL] 1.9 [VAL] 3.3 [VAL] 4.5 [VAL] 0.5 [VAL] 1.7 [VAL] 3.8 [VAL] 6.3 [VAL] 1.5 [VAL] 3.0 [VAL] 0.4 [VAL] 5.9 [VAL] 2.4 [VAL] 5.4",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.8 [VAL] 0.408163265 [VAL] 0.371621622 [VAL] 0.372881356 [VAL] 0.843313373 [VAL] 0.575609756 [VAL] 0.536666667 [VAL] 1.027559055 [VAL] 0.316770186 [VAL] 0.308457711 [VAL] 0.366197183 [VAL] 0.579787234 [VAL] 1.383928571 [VAL] 0.595833333 [VAL] 0.365517241 [VAL] 0.758928571 [VAL] 0.709923664 [VAL] 0.459074733 [VAL] 0.335483871 [VAL] 0.310714286",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Wood density (g/cm3) [VAL] 0.616344461 [VAL] 0.581289678 [VAL] 0.549356779 [VAL] 0.582913319 [VAL] 0.63332358 [VAL] 0.552038157 [VAL] 0.417615251 [VAL] 0.508894288 [VAL] 0.540188663 [VAL] 0.595851264 [VAL] 0.548754026 [VAL] 0.623096384 [VAL] 0.45782766 [VAL] 0.668952822 [VAL] 0.801656369 [VAL] 0.595410596 [VAL] 0.711611699 [VAL] 0.548022666 [VAL] 0.518397762 [VAL] 0.463828733",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Wood dry matter content [VAL] 0.54133758 [VAL] 0.271342282 [VAL] 0.516173285 [VAL] 0.455590551 [VAL] 0.51591687 [VAL] 0.339815418 [VAL] 0.544424779 [VAL] 0.518727273 [VAL] 0.518923885 [VAL] 0.455780886 [VAL] 0.481460177 [VAL] 0.522235294 [VAL] 0.422393617 [VAL] 0.447102222 [VAL] 0.627183544 [VAL] 0.534481818 [VAL] 0.450809595 [VAL] 0.353853147 [VAL] 0.540288066 [VAL] 0.524031008",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 58.39140811 [VAL] 38.08871609 [VAL] 113.1380435 [VAL] 68.41466262 [VAL] 104.52332 [VAL] 59.14478827 [VAL] 99.58179111 [VAL] 96.02661796 [VAL] 64.82594319 [VAL] 92.86732624 [VAL] 104.6874642 [VAL] 98.05168498 [VAL] 136.0533972 [VAL] 150.3647909 [VAL] 96.28260457 [VAL] 49.82848667 [VAL] 73.90635432 [VAL] 47.29945499 [VAL] 142.6662421 [VAL] 44.22190098",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Leaf dry matter content [VAL] 0.573486661 [VAL] 0.521520737 [VAL] 0.436886492 [VAL] 0.531877395 [VAL] 0.433026316 [VAL] 0.422052023 [VAL] 0.478987854 [VAL] 0.518522727 [VAL] 0.38678744 [VAL] 0.429204219 [VAL] 0.414956268 [VAL] 0.387927928 [VAL] 0.40744 [VAL] 0.430860215 [VAL] 0.455977778 [VAL] 0.472384342 [VAL] 0.368805704 [VAL] 0.430239044 [VAL] 0.48906087 [VAL] 0.409511229",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Leaf N concentration (%) [VAL] 1.86 [VAL] 1.33 [VAL] 0.834 [VAL] 2.391 [VAL] 2.553 [VAL] 1.438 [VAL] 1.596 [VAL] 1.685 [VAL] 1.561 [VAL] 2.59 [VAL] 1.258 [VAL] 1.556 [VAL] 1.063 [VAL] 1.53 [VAL] 1.843 [VAL] 0.81 [VAL] 2.18 [VAL] 2.364 [VAL] 1.34 [VAL] 1.48",
+    1
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Leaf P concentration (%) [VAL] 0.109 [VAL] 0.108 [VAL] 0.104 [VAL] 0.062 [VAL] 0.116 [VAL] 0.247 [VAL] 0.243 [VAL] 0.234 [VAL] 0.183 [VAL] 0.059 [VAL] 0.088 [VAL] 0.082 [VAL] 0.191 [VAL] 0.22 [VAL] 0.232 [VAL] 0.24 [VAL] 0.036 [VAL] 0.212 [VAL] 0.11 [VAL] 0.077",
+    0
+  ],
+  [
+    "[ATT] Leaf_Nitrogen_Content(%) [VAL] 1.36 [VAL] 3.31 [VAL] 1.77 [VAL] 1.86 [VAL] 1.38 [VAL] 1.57 [VAL] 2.18 [VAL] 3.15 [VAL] 1.66 [VAL] 1.72 [VAL] 2.44 [VAL] 2.99 [VAL] 1.59 [VAL] 2.94 [VAL] 1.26 [VAL] 1.51 [VAL] 2.09 [VAL] 1.97 [VAL] 2.05 [VAL] 1.83",
+    "[ATT] Leaf K concentration (%) [VAL] 0.77 [VAL] 1.02 [VAL] 0.45 [VAL] 0.49 [VAL] 0.5 [VAL] 1.62 [VAL] 0.87 [VAL] 0.4 [VAL] 0.82 [VAL] 0.4148 [VAL] 0.81 [VAL] 1.12 [VAL] 0.65 [VAL] 1.16 [VAL] 1.09 [VAL] 0.34 [VAL] 0.78 [VAL] 0.59 [VAL] 0.725 [VAL] 0.93",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Species name [VAL] Eurya acuminata DC. [VAL] Shorea robusta Gaertn. [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Alnus nepalensis D.Don [VAL] Aegle marmelos (L.) Correa [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Quercus semecarpifolia Sm. [VAL] Rhododendron arboreum variety1 [VAL] Rhododendron arboreum Sm. [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Ficus semicordata Buch.-Ham. ex Sm. [VAL] Dalbergia latifolia Roxb. [VAL] Quercus lamellosa Sm. [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Bombax ceiba L. [VAL] Dalbergia sissoo DC. [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Pinus roxburghii Sarg. [VAL] Rhododendron campanulatum D.Don [VAL] Lyonia ovalifolia (Wall.) Drude",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Tree id [VAL] Sch.wal_L_3 [VAL] Dal.lat_U_3 [VAL] Lyo.ova_U_1 [VAL] Pin.rox_L_1 [VAL] Abi.spe_U_2 [VAL] Myr.esc_U_1 [VAL] Tsu.dum_L_2 [VAL] Rho.bar_U_2 [VAL] Aln.nep_L_1 [VAL] Syz.cum_L_3 [VAL] Pin.rox_U_2 [VAL] Jun.rec_U_3 [VAL] Aln.nep_U_2 [VAL] Dal.lat_L_2 [VAL] Que.lam_L_2 [VAL] Hal.cor_U_1 [VAL] Jun.rec_L_1 [VAL] Rho.arb.var1_U_2 [VAL] Sho.rob_L_1 [VAL] Bom.cei_L_2",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Latitude [VAL] 28.00428693 [VAL] 27.22908737 [VAL] 28.10440927 [VAL] 27.43246721 [VAL] 27.55148915 [VAL] 27.53210004 [VAL] 28.1053524 [VAL] 28.10716289 [VAL] 27.16716019 [VAL] 27.56387777 [VAL] 27.74613085 [VAL] 27.45571987 [VAL] 28.09414227 [VAL] 27.55397279 [VAL] 27.2416148 [VAL] 27.56748157 [VAL] 28.09452055 [VAL] 27.53446039 [VAL] 28.10493565 [VAL] 27.5530025",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Longitude [VAL] 85.03289114 [VAL] 85.09390703 [VAL] 84.989997 [VAL] 85.34964778 [VAL] 85.3694253 [VAL] 85.01193973 [VAL] 85.03460993 [VAL] 85.32963482 [VAL] 85.02051182 [VAL] 84.99004369 [VAL] 85.32828533 [VAL] 85.36119713 [VAL] 85.01619682 [VAL] 85.15781972 [VAL] 85.34942416 [VAL] 85.3767707 [VAL] 85.01248112 [VAL] 85.07794303 [VAL] 85.06222805 [VAL] 85.35074531",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Aspect (degree) [VAL] 224.0 [VAL] 332.0 [VAL] 16.0 [VAL] 270.0 [VAL] 258.0 [VAL] 350.0 [VAL] 218.0 [VAL] 280.0 [VAL] 241.0 [VAL] 230.0 [VAL] 240.0 [VAL] 212.0 [VAL] 299.0 [VAL] 178.0 [VAL] 210.0 [VAL] 262.0 [VAL] 52.0 [VAL] 68.0 [VAL] 148.0 [VAL] 138.0",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Slope (degree) [VAL] 36 [VAL] 40 [VAL] 12 [VAL] 0 [VAL] 20 [VAL] 30 [VAL] 22 [VAL] 38 [VAL] 44 [VAL] 14 [VAL] 34 [VAL] 4 [VAL] 28 [VAL] 45 [VAL] 32 [VAL] 16 [VAL] 42 [VAL] 18 [VAL] 10 [VAL] 26",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Tree height (m) [VAL] 8.7 [VAL] 19.7 [VAL] 9.1 [VAL] 4.0 [VAL] 5.4 [VAL] 18.9 [VAL] 26.1 [VAL] 14.6 [VAL] 7.4 [VAL] 14.3 [VAL] 6.4 [VAL] 5.9 [VAL] 5.3 [VAL] 10.4 [VAL] 22.6 [VAL] 8.1 [VAL] 8.9 [VAL] 4.2 [VAL] 7.8 [VAL] 11.4",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Crown base height (m) [VAL] 1.1 [VAL] 0.45 [VAL] 2.9 [VAL] 1.8 [VAL] 0.9 [VAL] 2.1 [VAL] 2.3 [VAL] 0.2 [VAL] 0.6 [VAL] 3.2 [VAL] 4.6 [VAL] 1.5 [VAL] 5.0 [VAL] 4.5 [VAL] 8.6 [VAL] 6.5 [VAL] 6.0 [VAL] 2.4 [VAL] 5.7 [VAL] 0.8",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.7375 [VAL] 0.711538462 [VAL] 0.913043478 [VAL] 0.673333333 [VAL] 0.581896552 [VAL] 0.552 [VAL] 0.409395973 [VAL] 0.592 [VAL] 0.379464286 [VAL] 0.426086957 [VAL] 0.461538462 [VAL] 0.528571429 [VAL] 0.270408163 [VAL] 0.686956522 [VAL] 0.327868852 [VAL] 0.539325843 [VAL] 0.7 [VAL] 0.505154639 [VAL] 0.3 [VAL] 0.710638298",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Wood density (g/cm3) [VAL] 0.801656369 [VAL] 0.657012445 [VAL] 0.642465297 [VAL] 0.616121804 [VAL] 0.518397762 [VAL] 0.380083732 [VAL] 0.417615251 [VAL] 0.663741418 [VAL] 0.711429859 [VAL] 0.528333919 [VAL] 0.537382404 [VAL] 0.548022666 [VAL] 0.63332358 [VAL] 0.474388002 [VAL] 0.521143743 [VAL] 0.803869902 [VAL] 0.448866765 [VAL] 0.374206398 [VAL] 0.315482226 [VAL] 0.554959231",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Wood dry matter content [VAL] 0.550261438 [VAL] 0.518923885 [VAL] 0.558238276 [VAL] 0.450809595 [VAL] 0.544421053 [VAL] 0.514422111 [VAL] 0.495358974 [VAL] 0.306129032 [VAL] 0.339815418 [VAL] 0.432557781 [VAL] 0.419513514 [VAL] 0.547426778 [VAL] 0.501121495 [VAL] 0.648507463 [VAL] 0.472040816 [VAL] 0.365384615 [VAL] 0.439550562 [VAL] 0.271312741 [VAL] 0.481460177 [VAL] 0.408993289",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 61.98702042 [VAL] 102.6159346 [VAL] 75.39879492 [VAL] 59.24807995 [VAL] 103.5685714 [VAL] 79.4453404 [VAL] 29.51732257 [VAL] 74.22123765 [VAL] 100.7341901 [VAL] 41.41778875 [VAL] 98.34011677 [VAL] 128.8311718 [VAL] 64.41005885 [VAL] 85.99334286 [VAL] 27.43655342 [VAL] 68.77051372 [VAL] 88.66761493 [VAL] 72.61538462 [VAL] 55.54596003 [VAL] 84.99569675",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Leaf dry matter content [VAL] 0.472384342 [VAL] 0.514308176 [VAL] 0.410784314 [VAL] 0.433026316 [VAL] 0.396105033 [VAL] 0.405809483 [VAL] 0.371593724 [VAL] 0.455210526 [VAL] 0.362399151 [VAL] 0.539864061 [VAL] 0.4892827 [VAL] 0.4292891 [VAL] 0.6816 [VAL] 0.467985612 [VAL] 0.316763425 [VAL] 0.309597523 [VAL] 0.417382629 [VAL] 0.314208515 [VAL] 0.442131696 [VAL] 0.421935484",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Leaf N concentration (%) [VAL] 1.387 [VAL] 1.554 [VAL] 1.415 [VAL] 1.36 [VAL] 1.84 [VAL] 1.435 [VAL] 1.063 [VAL] 1.67 [VAL] 1.46 [VAL] 1.254 [VAL] 2.74 [VAL] 2.435 [VAL] 1.672 [VAL] 2.16 [VAL] 1.34 [VAL] 1.93 [VAL] 1.79 [VAL] 1.33 [VAL] 1.61 [VAL] 2.55",
+    0
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Leaf P concentration (%) [VAL] 0.224 [VAL] 0.067 [VAL] 0.094 [VAL] 0.068 [VAL] 0.232 [VAL] 0.148 [VAL] 0.192 [VAL] 0.078 [VAL] 0.095 [VAL] 0.22 [VAL] 0.112 [VAL] 0.124 [VAL] 0.109 [VAL] 0.193 [VAL] 0.707 [VAL] 0.104 [VAL] 0.317 [VAL] 0.191 [VAL] 0.183 [VAL] 0.123",
+    1
+  ],
+  [
+    "[ATT] Leaf_Phosphorus_Content(%) [VAL] 0.11 [VAL] 0.08 [VAL] 0.35 [VAL] 0.09 [VAL] 0.23 [VAL] 0.1 [VAL] 0.03 [VAL] 0.33 [VAL] 0.05 [VAL] 0.15 [VAL] 0.34 [VAL] 0.26 [VAL] 0.04 [VAL] 0.06 [VAL] 0.22 [VAL] 0.27 [VAL] 0.14 [VAL] 0.13 [VAL] 0.2 [VAL] 0.17",
+    "[ATT] Leaf K concentration (%) [VAL] 0.69 [VAL] 0.905 [VAL] 0.81 [VAL] 0.33 [VAL] 0.513 [VAL] 0.89 [VAL] 1.05 [VAL] 0.87 [VAL] 0.94 [VAL] 0.29 [VAL] 0.5 [VAL] 0.67 [VAL] 0.63 [VAL] 0.76 [VAL] 0.93 [VAL] 0.51 [VAL] 0.83 [VAL] 0.4148 [VAL] 1.014 [VAL] 0.54",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Species name [VAL] Alnus nepalensis D.Don [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Rhododendron arboreum variety1 [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Pinus roxburghii Sarg. [VAL] Shorea robusta Gaertn. [VAL] Pieris formosa (Wall.) D.Don [VAL] Eurya acuminata DC. [VAL] Bombax ceiba L. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Terminalia alata Roth [VAL] Quercus lamellosa Sm. [VAL] Abies spectabilis (D.Don) Mirb. [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Rhododendron campanulatum D.Don [VAL] Pinus wallichiana A.B.Jacks. [VAL] Aegle marmelos (L.) Correa [VAL] Syzygium cumini (L.) Skeels [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Myrica esculenta Buch.-Ham. ex D.Don",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Tree id [VAL] Dal.sis_U_2 [VAL] Dal.lat_L_2 [VAL] Myr.esc_L_3 [VAL] Tsu.dum_U_3 [VAL] Que.sem_L_2 [VAL] Que.lan_L_1 [VAL] Aln.nep_L_1 [VAL] Rho.arb.var1_U_3 [VAL] Syz.cum_U_2 [VAL] Lit.mon_L_2 [VAL] Abi.spe_U_1 [VAL] Que.lam_U_3 [VAL] Rho.cam_U_1 [VAL] Abi.spe_L_1 [VAL] Eur.acu_L_2 [VAL] Mal.phi_L_3 [VAL] Que.sem_L_3 [VAL] Bom.cei_L_2 [VAL] Rho.bar_L_1 [VAL] Ter.ala_L_1",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Latitude [VAL] 28.1020646 [VAL] 27.16661378 [VAL] 28.09414227 [VAL] 28.00428693 [VAL] 28.10391968 [VAL] 28.09120534 [VAL] 28.09394681 [VAL] 27.53699675 [VAL] 27.45499592 [VAL] 28.10804894 [VAL] 28.10714336 [VAL] 27.59962323 [VAL] 27.60018608 [VAL] 28.10493431 [VAL] 27.53355087 [VAL] 27.17940993 [VAL] 27.19298635 [VAL] 28.10367074 [VAL] 27.19249207 [VAL] 28.10339154",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Longitude [VAL] 84.98423402 [VAL] 85.02051182 [VAL] 85.32567319 [VAL] 85.3334718 [VAL] 85.04013017 [VAL] 85.32367436 [VAL] 85.06959382 [VAL] 85.32922402 [VAL] 85.00133554 [VAL] 85.07006899 [VAL] 85.32437433 [VAL] 85.03470448 [VAL] 85.10102277 [VAL] 85.06309491 [VAL] 85.08797684 [VAL] 85.01163212 [VAL] 85.03611406 [VAL] 85.32744622 [VAL] 85.03420643 [VAL] 85.04674877",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Aspect (degree) [VAL] 228.0 [VAL] 16.0 [VAL] 246.0 [VAL] 241.0 [VAL] 316.0 [VAL] 302.0 [VAL] 160.0 [VAL] 364.0 [VAL] 332.0 [VAL] 202.0 [VAL] 106.0 [VAL] 240.0 [VAL] 286.0 [VAL] 62.0 [VAL] 210.0 [VAL] 138.0 [VAL] 290.0 [VAL] 121.0 [VAL] 22.0 [VAL] 254.0",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Slope (degree) [VAL] 44 [VAL] 28 [VAL] 18 [VAL] 32 [VAL] 42 [VAL] 45 [VAL] 36 [VAL] 10 [VAL] 58 [VAL] 38 [VAL] 24 [VAL] 14 [VAL] 22 [VAL] 0 [VAL] 4 [VAL] 12 [VAL] 16 [VAL] 34 [VAL] 20 [VAL] 40",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Tree height (m) [VAL] 11.0 [VAL] 16.2 [VAL] 6.5 [VAL] 5.2 [VAL] 7.9 [VAL] 16.7 [VAL] 4.6 [VAL] 9.4 [VAL] 9.1 [VAL] 6.4 [VAL] 9.5 [VAL] 13.3 [VAL] 12.1 [VAL] 12.9 [VAL] 15.3 [VAL] 8.4 [VAL] 8.0 [VAL] 10.1 [VAL] 7.2 [VAL] 11.2",
+    1
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Crown base height (m) [VAL] 5.3 [VAL] 0.3 [VAL] 6.0 [VAL] 4.6 [VAL] 3.8 [VAL] 4.7 [VAL] 0.73 [VAL] 8.6 [VAL] 6.2 [VAL] 3.7 [VAL] 5.1 [VAL] 3.9 [VAL] 0.6 [VAL] 5.9 [VAL] 0.15 [VAL] 0.25 [VAL] 2.5 [VAL] 1.8 [VAL] 1.6 [VAL] 1.3",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.587878788 [VAL] 0.350782515 [VAL] 0.743902439 [VAL] 0.518518519 [VAL] 0.758928571 [VAL] 0.448087432 [VAL] 0.595833333 [VAL] 0.355677155 [VAL] 0.284848485 [VAL] 0.511538462 [VAL] 0.855421687 [VAL] 0.344632768 [VAL] 0.514450867 [VAL] 1.173228346 [VAL] 0.622516556 [VAL] 0.7 [VAL] 0.711538462 [VAL] 0.310714286 [VAL] 0.327868852 [VAL] 0.649056604",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Wood density (g/cm3) [VAL] 0.480326566 [VAL] 0.595851264 [VAL] 0.474388002 [VAL] 0.599471458 [VAL] 0.452119386 [VAL] 0.571549404 [VAL] 0.491200251 [VAL] 0.747222663 [VAL] 0.941640924 [VAL] 0.616121804 [VAL] 0.803869902 [VAL] 0.437518449 [VAL] 0.480434808 [VAL] 0.287229454 [VAL] 0.486607887 [VAL] 0.482317908 [VAL] 0.477783363 [VAL] 0.463610727 [VAL] 0.668952822 [VAL] 0.320771833",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Wood dry matter content [VAL] 0.554024896 [VAL] 0.422393617 [VAL] 0.492557377 [VAL] 0.514776119 [VAL] 0.403656174 [VAL] 0.523253333 [VAL] 0.439550562 [VAL] 0.505200642 [VAL] 0.519364548 [VAL] 0.466511628 [VAL] 0.546751269 [VAL] 0.544424779 [VAL] 0.279734375 [VAL] 0.429153318 [VAL] 0.547426778 [VAL] 0.19638009 [VAL] 0.507488038 [VAL] 0.455662651 [VAL] 0.377455621 [VAL] 0.666230769",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 78.4622287 [VAL] 55.54596003 [VAL] 27.43655342 [VAL] 71.9582395 [VAL] 38.36698991 [VAL] 61.4453125 [VAL] 162.5191948 [VAL] 67.22883841 [VAL] 73.96823432 [VAL] 98.05168498 [VAL] 77.35162307 [VAL] 68.77051372 [VAL] 99.56315759 [VAL] 136.0533972 [VAL] 58.95742933 [VAL] 83.48292452 [VAL] 169.0861141 [VAL] 136.5128676 [VAL] 79.4453404 [VAL] 60.23396417",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Leaf dry matter content [VAL] 0.394302477 [VAL] 0.387927928 [VAL] 0.394444444 [VAL] 0.539292237 [VAL] 0.409511229 [VAL] 0.442131696 [VAL] 0.424046365 [VAL] 0.587047619 [VAL] 0.495049505 [VAL] 0.453843416 [VAL] 0.479766173 [VAL] 0.410307167 [VAL] 0.320037106 [VAL] 0.553673469 [VAL] 0.455977778 [VAL] 0.522566845 [VAL] 0.34789644 [VAL] 0.433026316 [VAL] 0.405809483 [VAL] 0.493669565",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Leaf N concentration (%) [VAL] 2.723 [VAL] 1.044 [VAL] 1.57 [VAL] 2.638 [VAL] 3.09 [VAL] 1.907 [VAL] 1.36 [VAL] 1.99 [VAL] 1.2 [VAL] 1.49 [VAL] 0.81 [VAL] 1.669 [VAL] 1.66 [VAL] 2.4 [VAL] 1.843 [VAL] 1.72 [VAL] 1.63 [VAL] 1.254 [VAL] 1.93 [VAL] 1.441",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Leaf P concentration (%) [VAL] 0.084 [VAL] 0.059 [VAL] 0.06 [VAL] 0.7 [VAL] 0.136 [VAL] 0.057 [VAL] 0.197 [VAL] 0.317 [VAL] 0.088 [VAL] 0.101 [VAL] 0.104 [VAL] 0.113 [VAL] 0.076 [VAL] 0.082 [VAL] 0.175 [VAL] 0.29 [VAL] 0.046 [VAL] 0.094 [VAL] 0.064 [VAL] 0.049",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 21.1 [VAL] 13.4 [VAL] 15.4 [VAL] 19.7 [VAL] 12.0 [VAL] 14.3 [VAL] 18.0 [VAL] 6.0 [VAL] 15.0 [VAL] 18.3 [VAL] 12.7 [VAL] 4.3 [VAL] 14.0 [VAL] 17.6 [VAL] 13.7 [VAL] 10.0 [VAL] 4.1 [VAL] 3.0 [VAL] 20.4 [VAL] 11.6",
+    "[ATT] Leaf K concentration (%) [VAL] 0.39 [VAL] 0.697 [VAL] 0.48 [VAL] 0.94 [VAL] 0.29 [VAL] 0.4148 [VAL] 1.2 [VAL] 0.89 [VAL] 0.95 [VAL] 1.12 [VAL] 0.7 [VAL] 0.83 [VAL] 0.79 [VAL] 0.51 [VAL] 0.36 [VAL] 0.92 [VAL] 0.81 [VAL] 0.59 [VAL] 0.53 [VAL] 1.02",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Species name [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Terminalia alata Roth [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Rhododendron arboreum variety1 [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Shorea robusta Gaertn. [VAL] Quercus semecarpifolia Sm. [VAL] Rhododendron campanulatum D.Don [VAL] Pinus roxburghii Sarg. [VAL] Rhododendron arboreum Sm. [VAL] Bombax ceiba L. [VAL] Dalbergia sissoo DC. [VAL] Quercus lamellosa Sm. [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Schima wallichii (DC.) Korth. [VAL] Pinus wallichiana A.B.Jacks. [VAL] Alnus nepalensis D.Don [VAL] Aegle marmelos (L.) Correa [VAL] Lagerstroemia parviflora Roxb. [VAL] Pieris formosa (Wall.) D.Don",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Tree id [VAL] Lit.mon_U_3 [VAL] Lag.par_L_3 [VAL] Lag.par_U_2 [VAL] Mal.phi_L_1 [VAL] Sch.wal_U_3 [VAL] Abi.spe_U_2 [VAL] Mal.phi_L_3 [VAL] Que.lam_L_3 [VAL] Mal.phi_U_1 [VAL] Pin.rox_U_3 [VAL] Rho.bar_U_2 [VAL] Syz.cum_U_3 [VAL] Bom.cei_L_2 [VAL] Pin.wal_L_2 [VAL] Pin.wal_U_2 [VAL] Myr.esc_U_2 [VAL] Fic.sem_L_2 [VAL] Myr.esc_L_1 [VAL] Jun.rec_L_1 [VAL] Aeg.mar_L_2",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Latitude [VAL] 27.35368788 [VAL] 28.10481202 [VAL] 28.09597716 [VAL] 28.10348994 [VAL] 27.53446039 [VAL] 28.10367074 [VAL] 28.10631649 [VAL] 27.61062322 [VAL] 27.15999467 [VAL] 27.2115997 [VAL] 27.38085514 [VAL] 27.56347988 [VAL] 28.0975097 [VAL] 27.17931773 [VAL] 28.09120534 [VAL] 28.10493565 [VAL] 27.19238595 [VAL] 27.55457008 [VAL] 28.10531192 [VAL] 27.45499592",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Longitude [VAL] 85.10641652 [VAL] 85.11386787 [VAL] 85.32567319 [VAL] 85.06456266 [VAL] 85.08486816 [VAL] 85.33165863 [VAL] 85.32367436 [VAL] 85.07006899 [VAL] 85.08751441 [VAL] 85.34964778 [VAL] 85.32857736 [VAL] 85.33029187 [VAL] 85.00133554 [VAL] 85.3634216 [VAL] 85.08797684 [VAL] 85.32469729 [VAL] 85.00082256 [VAL] 85.0810321 [VAL] 85.32744622 [VAL] 85.10088095",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Aspect (degree) [VAL] 198.0 [VAL] 348.0 [VAL] 20.0 [VAL] 262.0 [VAL] 38.0 [VAL] 184.0 [VAL] 62.0 [VAL] 176.0 [VAL] 98.0 [VAL] 208.0 [VAL] 226.0 [VAL] 290.0 [VAL] 68.0 [VAL] 299.0 [VAL] 324.0 [VAL] 160.0 [VAL] 140.0 [VAL] 283.0 [VAL] 110.0 [VAL] 16.0",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Slope (degree) [VAL] 36 [VAL] 24 [VAL] 22 [VAL] 26 [VAL] 12 [VAL] 30 [VAL] 40 [VAL] 44 [VAL] 10 [VAL] 16 [VAL] 20 [VAL] 28 [VAL] 0 [VAL] 14 [VAL] 42 [VAL] 18 [VAL] 34 [VAL] 4 [VAL] 38 [VAL] 58",
+    1
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Tree height (m) [VAL] 4.1 [VAL] 7.0 [VAL] 9.3 [VAL] 7.7 [VAL] 14.8 [VAL] 11.9 [VAL] 15.5 [VAL] 9.8 [VAL] 4.8 [VAL] 14.3 [VAL] 9.1 [VAL] 16.2 [VAL] 16.7 [VAL] 22.6 [VAL] 5.3 [VAL] 5.4 [VAL] 16.9 [VAL] 11.3 [VAL] 7.8 [VAL] 9.5",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Crown base height (m) [VAL] 3.5 [VAL] 3.9 [VAL] 5.7 [VAL] 6.5 [VAL] 0.15 [VAL] 1.0 [VAL] 6.2 [VAL] 4.4 [VAL] 6.3 [VAL] 0.2 [VAL] 2.1 [VAL] 0.3 [VAL] 1.4 [VAL] 0.25 [VAL] 1.9 [VAL] 3.7 [VAL] 4.7 [VAL] 6.0 [VAL] 3.1 [VAL] 1.2",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.488888889 [VAL] 0.378723404 [VAL] 0.524590164 [VAL] 0.889534884 [VAL] 0.795031056 [VAL] 0.396 [VAL] 0.549222798 [VAL] 0.308457711 [VAL] 0.299212598 [VAL] 0.236486486 [VAL] 0.539325843 [VAL] 0.371621622 [VAL] 0.286516854 [VAL] 0.326530612 [VAL] 0.363128492 [VAL] 0.518518519 [VAL] 0.243816254 [VAL] 0.736842105 [VAL] 0.229540918 [VAL] 0.392712551",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Wood density (g/cm3) [VAL] 0.45782766 [VAL] 0.543399175 [VAL] 0.503509185 [VAL] 0.414530016 [VAL] 0.491200251 [VAL] 0.504228232 [VAL] 0.616344461 [VAL] 0.519197917 [VAL] 0.653539715 [VAL] 0.254807557 [VAL] 0.474388002 [VAL] 0.477783363 [VAL] 0.301101313 [VAL] 0.455388035 [VAL] 0.941640924 [VAL] 0.528333919 [VAL] 0.512551143 [VAL] 0.595410596 [VAL] 0.668952822 [VAL] 0.52918187",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Wood dry matter content [VAL] 0.455662651 [VAL] 0.403656174 [VAL] 0.482245763 [VAL] 0.495358974 [VAL] 0.43442953 [VAL] 0.432868526 [VAL] 0.472040816 [VAL] 0.464421134 [VAL] 0.429153318 [VAL] 0.518923885 [VAL] 0.37572327 [VAL] 0.395035971 [VAL] 0.498176101 [VAL] 0.558268956 [VAL] 0.739528302 [VAL] 0.370344828 [VAL] 0.524031008 [VAL] 0.307925072 [VAL] 0.429879276 [VAL] 0.432142857",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 139.6988482 [VAL] 88.66761493 [VAL] 68.2938987 [VAL] 44.22190098 [VAL] 74.96399362 [VAL] 69.58148021 [VAL] 150.1099436 [VAL] 113.674323 [VAL] 113.1380435 [VAL] 137.3382899 [VAL] 73.16084359 [VAL] 66.99532258 [VAL] 72.48167969 [VAL] 48.15955085 [VAL] 55.54596003 [VAL] 82.60516 [VAL] 66.55395361 [VAL] 48.72169371 [VAL] 110.4106601 [VAL] 169.0861141",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Leaf dry matter content [VAL] 0.34789644 [VAL] 0.484166667 [VAL] 0.316763425 [VAL] 0.504791155 [VAL] 0.411838317 [VAL] 0.40744 [VAL] 0.521520737 [VAL] 0.6816 [VAL] 0.323004926 [VAL] 0.380636364 [VAL] 0.465610619 [VAL] 0.469509595 [VAL] 0.420714286 [VAL] 0.368805704 [VAL] 0.65967509 [VAL] 0.438957476 [VAL] 0.492255639 [VAL] 0.419573171 [VAL] 0.385542169 [VAL] 0.394444444",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Leaf N concentration (%) [VAL] 1.554 [VAL] 1.78 [VAL] 1.574 [VAL] 2.185 [VAL] 1.36 [VAL] 1.19 [VAL] 1.98 [VAL] 2.54 [VAL] 1.958 [VAL] 1.904 [VAL] 1.556 [VAL] 2.02 [VAL] 1.88 [VAL] 3.017 [VAL] 3.09 [VAL] 1.56 [VAL] 2.29 [VAL] 1.85 [VAL] 1.534 [VAL] 1.83",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Leaf P concentration (%) [VAL] 0.113 [VAL] 0.112 [VAL] 0.201 [VAL] 0.17 [VAL] 0.29 [VAL] 0.104 [VAL] 0.166 [VAL] 0.118 [VAL] 0.128 [VAL] 0.082 [VAL] 0.141 [VAL] 0.179 [VAL] 0.122 [VAL] 0.312 [VAL] 0.124 [VAL] 0.048 [VAL] 0.096 [VAL] 0.067 [VAL] 0.165 [VAL] 0.199",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 20.0 [VAL] 10.0 [VAL] 20.0 [VAL] 0.0 [VAL] 15.0 [VAL] 0.0 [VAL] 45.0 [VAL] 35.0 [VAL] 20.0 [VAL] 10.0 [VAL] 30.0 [VAL] 0.0 [VAL] 50.0 [VAL] 10.0 [VAL] 20.0 [VAL] 30.0 [VAL] 60.0 [VAL] 20.0 [VAL] 60.0 [VAL] 20.0",
+    "[ATT] Leaf K concentration (%) [VAL] 0.697 [VAL] 1.18 [VAL] 0.52 [VAL] 0.95 [VAL] 0.92 [VAL] 0.44 [VAL] 0.53 [VAL] 0.811 [VAL] 1.186 [VAL] 1.2 [VAL] 0.96 [VAL] 1.02 [VAL] 0.86 [VAL] 0.79 [VAL] 0.725 [VAL] 0.84 [VAL] 0.62 [VAL] 0.59 [VAL] 1.07 [VAL] 1.01",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Species name [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Rhododendron campanulatum D.Don [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Terminalia alata Roth [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Alnus nepalensis D.Don [VAL] Pieris formosa (Wall.) D.Don [VAL] Pinus wallichiana A.B.Jacks. [VAL] Rhododendron arboreum Sm. [VAL] Shorea robusta Gaertn. [VAL] Aegle marmelos (L.) Correa [VAL] Lyonia ovalifolia (Wall.) Drude [VAL] Dalbergia sissoo DC. [VAL] Lagerstroemia parviflora Roxb. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Haldina cordifolia (Roxb.) Ridsdale [VAL] Abies spectabilis (D.Don) Mirb. [VAL] Quercus semecarpifolia Sm. [VAL] Litsea monopetala (Roxb.) Pers. [VAL] Schima wallichii (DC.) Korth.",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Tree id [VAL] Fic.sem_L_2 [VAL] Bom.cei_L_3 [VAL] Ter.ala_U_2 [VAL] Bom.cei_U_1 [VAL] Hal.cor_U_3 [VAL] Bom.cei_U_3 [VAL] Hal.cor_L_1 [VAL] Syz.cum_L_1 [VAL] Dal.sis_L_1 [VAL] Myr.esc_L_3 [VAL] Lyo.ova_U_1 [VAL] Aln.nep_L_1 [VAL] Rho.arb.cin_L_2 [VAL] Eur.acu_U_2 [VAL] Pie.for_L_3 [VAL] Pin.rox_U_2 [VAL] Dal.sis_U_1 [VAL] Ter.ala_L_3 [VAL] Fic.sem_L_3 [VAL] Pin.wal_L_2",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Latitude [VAL] 27.55148915 [VAL] 27.74631819 [VAL] 28.10511377 [VAL] 28.09716596 [VAL] 28.05890165 [VAL] 28.11483543 [VAL] 27.56478972 [VAL] 27.70780033 [VAL] 27.74613085 [VAL] 27.53257865 [VAL] 27.42848128 [VAL] 27.53446039 [VAL] 28.09415309 [VAL] 27.53752607 [VAL] 27.60002506 [VAL] 27.35360499 [VAL] 27.1842514 [VAL] 27.15999467 [VAL] 27.16696624 [VAL] 27.53490413",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Longitude [VAL] 85.04681113 [VAL] 85.32707884 [VAL] 85.32744622 [VAL] 85.36467738 [VAL] 85.1147022 [VAL] 85.02678702 [VAL] 85.37537822 [VAL] 85.01195289 [VAL] 85.02467335 [VAL] 85.06959382 [VAL] 85.33915565 [VAL] 85.33029187 [VAL] 85.04810002 [VAL] 85.37516573 [VAL] 85.0134592 [VAL] 85.08797684 [VAL] 85.34942416 [VAL] 85.02051182 [VAL] 85.0810321 [VAL] 85.03541015",
+    1
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Aspect (degree) [VAL] 240.0 [VAL] 182.0 [VAL] 228.0 [VAL] 160.0 [VAL] 106.0 [VAL] 198.0 [VAL] 30.0 [VAL] 184.0 [VAL] 138.0 [VAL] 144.0 [VAL] 22.0 [VAL] 124.0 [VAL] 241.0 [VAL] 350.0 [VAL] 192.0 [VAL] 120.0 [VAL] 32.0 [VAL] 110.0 [VAL] 322.0 [VAL] 286.0",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Slope (degree) [VAL] 24 [VAL] 18 [VAL] 40 [VAL] 58 [VAL] 32 [VAL] 14 [VAL] 44 [VAL] 16 [VAL] 38 [VAL] 26 [VAL] 20 [VAL] 42 [VAL] 10 [VAL] 45 [VAL] 30 [VAL] 34 [VAL] 0 [VAL] 12 [VAL] 36 [VAL] 28",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Tree height (m) [VAL] 9.1 [VAL] 11.2 [VAL] 7.8 [VAL] 7.0 [VAL] 4.0 [VAL] 14.3 [VAL] 11.3 [VAL] 5.3 [VAL] 16.2 [VAL] 15.5 [VAL] 7.5 [VAL] 9.2 [VAL] 9.6 [VAL] 18.9 [VAL] 13.5 [VAL] 8.0 [VAL] 5.6 [VAL] 5.9 [VAL] 12.7 [VAL] 13.3",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Crown base height (m) [VAL] 3.4 [VAL] 3.7 [VAL] 5.0 [VAL] 1.4 [VAL] 8.6 [VAL] 0.0 [VAL] 0.3 [VAL] 3.8 [VAL] 3.5 [VAL] 2.7 [VAL] 0.25 [VAL] 3.6 [VAL] 6.4 [VAL] 4.9 [VAL] 5.2 [VAL] 2.5 [VAL] 4.7 [VAL] 0.6 [VAL] 3.0 [VAL] 5.1",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.843313373 [VAL] 0.429078014 [VAL] 1.121019108 [VAL] 0.323333333 [VAL] 0.458874459 [VAL] 0.344632768 [VAL] 0.336170213 [VAL] 0.630769231 [VAL] 0.586466165 [VAL] 0.44600939 [VAL] 0.54 [VAL] 1.270967742 [VAL] 0.415492958 [VAL] 0.603053435 [VAL] 0.286516854 [VAL] 0.514450867 [VAL] 0.418439716 [VAL] 0.335483871 [VAL] 0.296153846 [VAL] 0.336134454",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Wood density (g/cm3) [VAL] 0.506786205 [VAL] 0.543716885 [VAL] 0.417387718 [VAL] 0.549736346 [VAL] 0.52918187 [VAL] 0.498587657 [VAL] 0.929425871 [VAL] 0.533097974 [VAL] 0.581029885 [VAL] 0.518397762 [VAL] 0.653539715 [VAL] 0.543399175 [VAL] 0.385188151 [VAL] 0.456170219 [VAL] 0.756482311 [VAL] 0.369186886 [VAL] 0.254807557 [VAL] 0.61933094 [VAL] 0.623712481 [VAL] 0.528008866",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Wood dry matter content [VAL] 0.522306034 [VAL] 0.501356784 [VAL] 0.508192771 [VAL] 0.48144186 [VAL] 0.598055556 [VAL] 0.422393617 [VAL] 0.558268956 [VAL] 0.384749164 [VAL] 0.385307692 [VAL] 0.336145251 [VAL] 0.527379095 [VAL] 0.370344828 [VAL] 0.518727273 [VAL] 0.616740088 [VAL] 0.432557781 [VAL] 0.472857143 [VAL] 0.295066225 [VAL] 0.534481818 [VAL] 0.472191489 [VAL] 0.392802768",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 38.36698991 [VAL] 77.46320953 [VAL] 143.4500926 [VAL] 52.1277729 [VAL] 47.29945499 [VAL] 92.03632001 [VAL] 45.25236502 [VAL] 73.96823432 [VAL] 72.10622361 [VAL] 89.57906945 [VAL] 51.96039113 [VAL] 83.07502873 [VAL] 117.8612299 [VAL] 85.01576763 [VAL] 139.5114012 [VAL] 71.17741011 [VAL] 150.3647909 [VAL] 73.90635432 [VAL] 71.9582395 [VAL] 104.52332",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Leaf dry matter content [VAL] 0.434325452 [VAL] 0.491374046 [VAL] 0.422052023 [VAL] 0.409058598 [VAL] 0.376428571 [VAL] 0.521520737 [VAL] 0.429204219 [VAL] 0.565527108 [VAL] 0.499158654 [VAL] 0.635248227 [VAL] 0.474132841 [VAL] 0.409511229 [VAL] 0.587047619 [VAL] 0.429285714 [VAL] 0.492255639 [VAL] 0.34092517 [VAL] 0.65967509 [VAL] 0.40540163 [VAL] 0.398948339 [VAL] 0.410307167",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Leaf N concentration (%) [VAL] 1.66 [VAL] 0.85 [VAL] 2.148 [VAL] 1.86 [VAL] 1.254 [VAL] 2.16 [VAL] 1.76 [VAL] 1.91 [VAL] 1.917 [VAL] 3.25 [VAL] 1.554 [VAL] 1.19 [VAL] 1.387 [VAL] 2.63 [VAL] 2.637 [VAL] 3.139 [VAL] 2.553 [VAL] 1.301 [VAL] 1.063 [VAL] 2.4",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Leaf P concentration (%) [VAL] 0.091 [VAL] 0.1 [VAL] 0.126 [VAL] 0.234 [VAL] 0.296 [VAL] 0.199 [VAL] 0.096 [VAL] 0.122 [VAL] 0.057 [VAL] 0.196 [VAL] 0.18 [VAL] 0.11 [VAL] 0.067 [VAL] 0.166 [VAL] 0.317 [VAL] 0.224 [VAL] 0.24 [VAL] 0.118 [VAL] 0.071 [VAL] 0.197",
+    0
+  ],
+  [
+    "[ATT] Lon [VAL] -83.57258499 [VAL] -83.19793177 [VAL] -83.56487665 [VAL] -83.20359358 [VAL] -83.19793009 [VAL] -83.55855159 [VAL] -83.58201203 [VAL] -83.57687686 [VAL] -83.53330689 [VAL] -83.50562557 [VAL] -83.52152185 [VAL] -83.51830755 [VAL] -83.56789967 [VAL] -83.53351124 [VAL] -83.513834 [VAL] -83.20528278 [VAL] -83.201613 [VAL] -83.49742379 [VAL] -83.53069793 [VAL] -83.33579404",
+    "[ATT] Leaf K concentration (%) [VAL] 1.12 [VAL] 0.82 [VAL] 0.61 [VAL] 0.32 [VAL] 1.03 [VAL] 0.69 [VAL] 0.94 [VAL] 1.18 [VAL] 0.64 [VAL] 0.29 [VAL] 1.58 [VAL] 0.95 [VAL] 1.39 [VAL] 0.42 [VAL] 0.55 [VAL] 0.98 [VAL] 0.57 [VAL] 0.59 [VAL] 0.71 [VAL] 0.92",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Species name [VAL] Aegle marmelos (L.) Correa [VAL] Mallotus philippensis (Lam.) Mull.Arg. [VAL] Quercus lamellosa Sm. [VAL] Rhododendron arboreum var. cinnamomeum (Wall. ex G.Don) Lindl. [VAL] Pinus wallichiana A.B.Jacks. [VAL] Rhododendron campanulatum D.Don [VAL] Dalbergia latifolia Roxb. [VAL] Schima wallichii (DC.) Korth. [VAL] Dalbergia sissoo DC. [VAL] Juniperus recurva Buch.-Ham. ex D.Don [VAL] Syzygium cumini (L.) Skeels [VAL] Shorea robusta Gaertn. [VAL] Bombax ceiba L. [VAL] Quercus lanata Sm. [VAL] Eurya acuminata DC. [VAL] Myrica esculenta Buch.-Ham. ex D.Don [VAL] Pinus roxburghii Sarg. [VAL] Rhododendron barbatum Wall. ex G.Don [VAL] Tsuga dumosa (D.Don) Eichler [VAL] Alnus nepalensis D.Don",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Tree id [VAL] Pie.for_L_2 [VAL] Tsu.dum_U_1 [VAL] Myr.esc_L_1 [VAL] Lag.par_L_2 [VAL] Rho.arb.cin_U_3 [VAL] Jun.rec_U_1 [VAL] Hal.cor_L_2 [VAL] Tsu.dum_L_3 [VAL] Que.sem_U_2 [VAL] Aln.nep_L_1 [VAL] Syz.cum_L_3 [VAL] Pie.for_U_1 [VAL] Bom.cei_U_1 [VAL] Hal.cor_U_2 [VAL] Syz.cum_L_2 [VAL] Sho.rob_L_1 [VAL] Pin.rox_U_2 [VAL] Fic.sem_U_3 [VAL] Lag.par_U_2 [VAL] Dal.sis_L_1",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Latitude [VAL] 27.16696624 [VAL] 27.17931773 [VAL] 27.55435576 [VAL] 28.10754569 [VAL] 27.56952264 [VAL] 28.09400439 [VAL] 27.60748931 [VAL] 27.38128144 [VAL] 28.10502727 [VAL] 27.53752607 [VAL] 28.09438166 [VAL] 27.45340303 [VAL] 28.10402906 [VAL] 27.19976647 [VAL] 27.57084916 [VAL] 27.15999467 [VAL] 28.11001785 [VAL] 27.55304994 [VAL] 27.45499592 [VAL] 28.1020646",
+    1
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Longitude [VAL] 85.02467335 [VAL] 85.37774518 [VAL] 85.04482194 [VAL] 85.02050889 [VAL] 85.02678702 [VAL] 85.32744622 [VAL] 85.15816153 [VAL] 85.07738136 [VAL] 85.03930262 [VAL] 85.33915565 [VAL] 85.33365713 [VAL] 84.98803681 [VAL] 85.21118889 [VAL] 85.36198846 [VAL] 85.36328296 [VAL] 85.06681538 [VAL] 85.00095667 [VAL] 85.03420643 [VAL] 85.3399423 [VAL] 85.08751441",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Aspect (degree) [VAL] 224.0 [VAL] 218.0 [VAL] 262.0 [VAL] 198.0 [VAL] 242.0 [VAL] 220.0 [VAL] 254.0 [VAL] 320.0 [VAL] 4.0 [VAL] 272.0 [VAL] 180.0 [VAL] 60.0 [VAL] 212.0 [VAL] 268.0 [VAL] 106.0 [VAL] 188.0 [VAL] 258.0 [VAL] 248.0 [VAL] 340.0 [VAL] 334.0",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Slope (degree) [VAL] 45 [VAL] 44 [VAL] 10 [VAL] 16 [VAL] 42 [VAL] 4 [VAL] 0 [VAL] 30 [VAL] 34 [VAL] 32 [VAL] 36 [VAL] 38 [VAL] 28 [VAL] 12 [VAL] 18 [VAL] 14 [VAL] 40 [VAL] 58 [VAL] 22 [VAL] 26",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Tree height (m) [VAL] 11.2 [VAL] 4.7 [VAL] 6.9 [VAL] 8.8 [VAL] 8.0 [VAL] 13.5 [VAL] 4.2 [VAL] 14.3 [VAL] 7.8 [VAL] 8.7 [VAL] 16.8 [VAL] 5.4 [VAL] 5.1 [VAL] 6.5 [VAL] 5.3 [VAL] 15.1 [VAL] 9.5 [VAL] 18.3 [VAL] 14.9 [VAL] 6.6",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Crown base height (m) [VAL] 0.73 [VAL] 4.4 [VAL] 1.2 [VAL] 4.7 [VAL] 3.2 [VAL] 3.6 [VAL] 0.6 [VAL] 2.7 [VAL] 0.45 [VAL] 5.1 [VAL] 4.9 [VAL] 0.7 [VAL] 1.6 [VAL] 8.6 [VAL] 6.2 [VAL] 6.3 [VAL] 2.3 [VAL] 0.3 [VAL] 0.2 [VAL] 5.5",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Tree height diameter ratio (m/cm) [VAL] 0.485185185 [VAL] 0.286516854 [VAL] 0.47826087 [VAL] 0.415492958 [VAL] 0.349090909 [VAL] 0.455555556 [VAL] 0.205426357 [VAL] 0.365517241 [VAL] 0.366197183 [VAL] 1.140186916 [VAL] 0.552 [VAL] 0.323333333 [VAL] 0.574468085 [VAL] 0.296153846 [VAL] 0.294736842 [VAL] 0.25 [VAL] 0.464285714 [VAL] 0.617403986 [VAL] 0.334558824 [VAL] 0.394495413",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Wood density (g/cm3) [VAL] 0.54839645 [VAL] 0.506786205 [VAL] 0.417387718 [VAL] 0.486607887 [VAL] 0.540744879 [VAL] 0.587110467 [VAL] 0.380083732 [VAL] 0.467876108 [VAL] 0.446359178 [VAL] 0.624438182 [VAL] 0.456170219 [VAL] 0.591948589 [VAL] 0.369186886 [VAL] 0.595410596 [VAL] 0.711611699 [VAL] 0.941640924 [VAL] 0.498587657 [VAL] 0.315482226 [VAL] 0.233534405 [VAL] 0.623096384",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Wood dry matter content [VAL] 0.414795082 [VAL] 0.429153318 [VAL] 0.419513514 [VAL] 0.463820225 [VAL] 0.616740088 [VAL] 0.514776119 [VAL] 0.236933333 [VAL] 0.514422111 [VAL] 0.544421053 [VAL] 0.432557781 [VAL] 0.550261438 [VAL] 0.486594203 [VAL] 0.461271186 [VAL] 0.381783088 [VAL] 0.46 [VAL] 0.427752976 [VAL] 0.385307692 [VAL] 0.566640986 [VAL] 0.429879276 [VAL] 0.472040816",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Specific leaf area (cm2/g) [VAL] 48.72169371 [VAL] 96.02661796 [VAL] 169.0861141 [VAL] 40.54681534 [VAL] 68.41466262 [VAL] 113.6114455 [VAL] 66.99532258 [VAL] 42.15526518 [VAL] 29.51732257 [VAL] 139.6988482 [VAL] 60.23396417 [VAL] 45.42404944 [VAL] 115.355431 [VAL] 162.5191948 [VAL] 62.12547204 [VAL] 35.85157637 [VAL] 37.44414699 [VAL] 143.4500926 [VAL] 137.3382899 [VAL] 55.07366305",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Leaf dry matter content [VAL] 0.439497569 [VAL] 0.435266667 [VAL] 0.527991453 [VAL] 0.521520737 [VAL] 0.333781095 [VAL] 0.479766173 [VAL] 0.414956268 [VAL] 0.430860215 [VAL] 0.486604702 [VAL] 0.499158654 [VAL] 0.438099631 [VAL] 0.430033638 [VAL] 0.467985612 [VAL] 0.526746303 [VAL] 0.415799373 [VAL] 0.33552868 [VAL] 0.417734807 [VAL] 0.36488665 [VAL] 0.396105033 [VAL] 0.466949666",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Leaf N concentration (%) [VAL] 1.671 [VAL] 0.845 [VAL] 1.61 [VAL] 1.958 [VAL] 1.168 [VAL] 2.364 [VAL] 2.553 [VAL] 1.84 [VAL] 1.3 [VAL] 1.57 [VAL] 1.344 [VAL] 2.16 [VAL] 1.917 [VAL] 0.953 [VAL] 1.387 [VAL] 2.857 [VAL] 1.434 [VAL] 1.36 [VAL] 1.49 [VAL] 1.438",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Leaf P concentration (%) [VAL] 0.18 [VAL] 0.192 [VAL] 0.114 [VAL] 0.132 [VAL] 0.126 [VAL] 0.214 [VAL] 0.062 [VAL] 0.118 [VAL] 0.104 [VAL] 0.122 [VAL] 0.238 [VAL] 0.074 [VAL] 0.071 [VAL] 0.146 [VAL] 0.196 [VAL] 0.707 [VAL] 0.125 [VAL] 0.12 [VAL] 0.101 [VAL] 0.049",
+    0
+  ],
+  [
+    "[ATT] Lat [VAL] 8.676493121 [VAL] 8.678440908 [VAL] 8.703514952 [VAL] 8.677521246 [VAL] 8.703454603 [VAL] 8.666334674 [VAL] 8.70041491 [VAL] 8.680439321 [VAL] 8.704804927 [VAL] 8.72173763 [VAL] 8.705386547 [VAL] 8.678273857 [VAL] 8.70660712 [VAL] 8.68019281 [VAL] 8.678428419 [VAL] 8.705222011 [VAL] 8.415284604 [VAL] 8.719260357 [VAL] 8.707199385 [VAL] 8.678351389",
+    "[ATT] Leaf K concentration (%) [VAL] 0.45 [VAL] 1.41 [VAL] 0.65 [VAL] 1.18 [VAL] 0.697 [VAL] 0.811 [VAL] 0.46 [VAL] 0.8 [VAL] 0.6 [VAL] 0.39 [VAL] 1.58 [VAL] 0.86 [VAL] 0.98 [VAL] 0.74 [VAL] 0.82 [VAL] 0.56 [VAL] 0.42 [VAL] 0.7 [VAL] 0.79 [VAL] 0.72",
+    0
+  ]
+]

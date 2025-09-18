@@ -1,0 +1,402 @@
+[
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] x [VAL] -73.08869444 [VAL] -76.10580556 [VAL] -75.34941667 [VAL] -75.34925 [VAL] -74.88319444 [VAL] -74.97133333 [VAL] -74.92422222 [VAL] -75.81458947 [VAL] -75.34397222 [VAL] -74.87205556 [VAL] -73.02469444 [VAL] -74.89155556 [VAL] -75.81343706 [VAL] -76.59383333 [VAL] -74.87269444 [VAL] -75.12972222 [VAL] -74.89175 [VAL] -72.98991667 [VAL] -74.89580556 [VAL] -74.20494444",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] y [VAL] 6.84175 [VAL] 2.036841 [VAL] 10.02663889 [VAL] 6.522209006 [VAL] 6.926638889 [VAL] 6.526 [VAL] 11.14211111 [VAL] 7.08775 [VAL] 6.524305779 [VAL] 5.192016667 [VAL] 11.28430556 [VAL] 11.14683333 [VAL] 7.078638889 [VAL] 6.532416667 [VAL] 10.05416667 [VAL] 9.901416667 [VAL] 6.532388889 [VAL] 10.03813889 [VAL] 10.05330556 [VAL] 11.28752778",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] Municipality [VAL] Villavieja [VAL] Toledo [VAL] Santa Marta [VAL] Olaya [VAL] Ituango [VAL] Colos?14-11-14 [VAL] Colos?11-11-14 [VAL] Piedecuesta [VAL] Colos?11-12-14 [VAL] ZAMBRANO [VAL] La Pintada [VAL] GirXiao  [VAL] El Guamo [VAL] Santa Fe de Antioquia [VAL] Valle del Cauca [VAL] Tulua [VAL] Colos?13-11-14 [VAL] Patia [VAL] Mendez [VAL] La Paila",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] species [VAL] Hura crepitans [VAL] Astronium graveolens [VAL] 13 [VAL] Platymiscium pinnatum [VAL] 12 [VAL] Hymenaea courbaril [VAL] Cedrela odorata [VAL] 4 [VAL] 11 [VAL] Tabebuia rosea [VAL] Swietenia macrophylla [VAL] 1 [VAL] 7 [VAL] Albizia saman [VAL] 5 [VAL] 9 [VAL] 15 [VAL] 2 [VAL] Bulnesia arborea [VAL] Caesalpinia ebano",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] TotalHeight [VAL] 13.6 [VAL] 5.0 [VAL] 16.6 [VAL] 1.3 [VAL] 10.3 [VAL] 19.3 [VAL] 12.5 [VAL] 6.5 [VAL] 25.7 [VAL] 25.0 [VAL] 22.6 [VAL] 10.6 [VAL] 17.2 [VAL] 4.1 [VAL] 15.6 [VAL] 5.8 [VAL] 11.5 [VAL] 24.2 [VAL] 21.58 [VAL] 11.35",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] Foliararea_cm2 [VAL] 28.257 [VAL] 148.061 [VAL] 270.624 [VAL] 283.838 [VAL] 170.8 [VAL] 28.04 [VAL] 85.059 [VAL] 222.99 [VAL] 301.42 [VAL] 64.242 [VAL] 121.22 [VAL] 99.154102 [VAL] 265.53 [VAL] 264.725048 [VAL] 48.166 [VAL] 17.187 [VAL] 167.83 [VAL] 47.77 [VAL] 190.21 [VAL] 185.942",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 3.27 [VAL] 3.67 [VAL] 0.63 [VAL] 3.01 [VAL] 0.4 [VAL] 0.428 [VAL] 2.26 [VAL] 0.711 [VAL] 1.0 [VAL] 0.5 [VAL] 0.3 [VAL] 0.35 [VAL] 2.76 [VAL] 0.92 [VAL] 1.17 [VAL] 0.57 [VAL] 3.81 [VAL] 1.85 [VAL] 0.694 [VAL] 0.16",
+    0
+  ],
+  [
+    "[ATT] DATO [VAL] 398 [VAL] 1183 [VAL] 193 [VAL] 1442 [VAL] 569 [VAL] 69 [VAL] 954 [VAL] 800 [VAL] 1668 [VAL] 1875 [VAL] 328 [VAL] 712 [VAL] 814 [VAL] 993 [VAL] 882 [VAL] 1938 [VAL] 360 [VAL] 1478 [VAL] 686 [VAL] 1150",
+    "[ATT] wooddensity_branch [VAL] 0.63 [VAL] 0.86 [VAL] 0.8 [VAL] 0.73 [VAL] 0.0 [VAL] 0.45 [VAL] 0.34 [VAL] 0.82 [VAL] 0.78 [VAL] 0.54 [VAL] 0.69 [VAL] 0.38 [VAL] 0.6 [VAL] 0.41 [VAL] 0.62 [VAL] 0.75 [VAL] 0.42 [VAL] 0.31 [VAL] 0.59 [VAL] 0.66",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] x [VAL] -75.83241667 [VAL] -74.11347222 [VAL] -74.20327778 [VAL] -76.16219444 [VAL] -75.22138889 [VAL] -75.34383333 [VAL] -74.97133333 [VAL] -74.20794444 [VAL] -74.90247222 [VAL] -75.34313889 [VAL] -74.91958333 [VAL] -75.62433333 [VAL] -75.80498849 [VAL] -74.90133333 [VAL] -75.61391667 [VAL] -75.62702778 [VAL] -75.12972222 [VAL] -72.99205556 [VAL] -76.35460833 [VAL] -74.8735",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] y [VAL] 5.073833333 [VAL] 10.05272222 [VAL] 7.078138889 [VAL] 5.747722222 [VAL] 7.084833333 [VAL] 11.29066667 [VAL] 11.28530556 [VAL] 10.036 [VAL] 2.01371 [VAL] 6.911027778 [VAL] 4.303166667 [VAL] 6.946527778 [VAL] 9.902472222 [VAL] 10.01794444 [VAL] 4.267611111 [VAL] 11.18105556 [VAL] 11.14405556 [VAL] 5.726222222 [VAL] 6.528083333 [VAL] 9.533805556",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] Municipality [VAL] Colos?11-12-14 [VAL] La Paila [VAL] ZAMBRANO [VAL] Piedras_Guataquito [VAL] Santa Marta [VAL] Valle del Cauca [VAL] La Pintada [VAL] Vedillo_Palmarosa [VAL] Toledo [VAL] Guamo [VAL] Olaya [VAL] Patia [VAL] Piedecuesta [VAL] Colos?14-11-14 [VAL] Tulua [VAL] Mariquita [VAL] GirXiao  [VAL] Ituango [VAL] Villavieja [VAL] El Guamo",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] species [VAL] 9 [VAL] 11 [VAL] 13 [VAL] 7 [VAL] Astronium graveolens [VAL] Caesalpinia ebano [VAL] Ceiba pentandra [VAL] Bulnesia arborea [VAL] Bursera simaruba [VAL] Tabebuia rosea [VAL] Swietenia macrophylla [VAL] 14 [VAL] Hymenaea courbaril [VAL] 15 [VAL] Cedrela odorata [VAL] Platymiscium pinnatum [VAL] 10 [VAL] 6 [VAL] 3 [VAL] 12",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] TotalHeight [VAL] 22.8 [VAL] 5.5 [VAL] 3.5 [VAL] 26.8 [VAL] 25.0 [VAL] 6.2 [VAL] 18.5 [VAL] 7.5 [VAL] 9.5 [VAL] 8.5 [VAL] 15.1 [VAL] 12.5 [VAL] 10.4 [VAL] 15.2 [VAL] 25.1 [VAL] 21.0 [VAL] 13.5 [VAL] 19.6 [VAL] 7.0 [VAL] 4.1",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] Foliararea_cm2 [VAL] 224.596 [VAL] 120.64 [VAL] 224.692 [VAL] 31.768 [VAL] 47.084 [VAL] 240.83 [VAL] 350.719547 [VAL] 171.917 [VAL] 58.388 [VAL] 232.42 [VAL] 134.49 [VAL] 224.611 [VAL] 97.831 [VAL] 23.903 [VAL] 144.508 [VAL] 53.635 [VAL] 29.45 [VAL] 59.743 [VAL] 98.884 [VAL] 168.217",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 3.0 [VAL] 0.67 [VAL] 0.79 [VAL] 0.46 [VAL] 0.62 [VAL] 0.5 [VAL] 0.83 [VAL] 1.06 [VAL] 0.58 [VAL] 10.43 [VAL] 4.66 [VAL] 1.9 [VAL] 0.68 [VAL] 2.57 [VAL] 0.7 [VAL] 0.273 [VAL] 6.27 [VAL] 0.43 [VAL] 0.794 [VAL] 0.88",
+    0
+  ],
+  [
+    "[ATT] Family [VAL] Clusiaceae [VAL] Burseraceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Rubiaceae [VAL] Clusiaceae [VAL] Clusiaceae [VAL] Burseraceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae [VAL] Araliaceae [VAL] Melastomataceae [VAL] Annonaceae [VAL] Primulaceae [VAL] Araliaceae [VAL] Euphorbiaceae [VAL] Annonaceae [VAL] Melastomataceae [VAL] Burseraceae",
+    "[ATT] wooddensity_branch [VAL] 0.4 [VAL] 0.6 [VAL] 0.46 [VAL] 0.34 [VAL] 0.88 [VAL] 0.35 [VAL] 0.65 [VAL] 0.43 [VAL] 0.45 [VAL] 0.0 [VAL] 0.42 [VAL] 0.28 [VAL] 0.79 [VAL] 0.49 [VAL] 0.57 [VAL] 0.26 [VAL] 0.62 [VAL] 0.84 [VAL] 0.27 [VAL] 0.14",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] x [VAL] -75.68916667 [VAL] -77.3502 [VAL] -74.88319444 [VAL] -75.83361111 [VAL] -76.09038889 [VAL] -74.90086111 [VAL] -75.63072222 [VAL] -75.61333333 [VAL] -75.69638889 [VAL] -74.11977778 [VAL] -72.979 [VAL] -75.83229628 [VAL] -74.90247222 [VAL] -74.20211111 [VAL] -75.34441667 [VAL] -75.82811111 [VAL] -74.841451 [VAL] -74.74331667 [VAL] -77.05386 [VAL] -74.94441667",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] y [VAL] 5.725111111 [VAL] 4.02575 [VAL] 3.163722222 [VAL] 4.283027778 [VAL] 3.162888889 [VAL] 10.05194444 [VAL] 6.856638889 [VAL] 6.527888889 [VAL] 6.908472222 [VAL] 5.725277778 [VAL] 10.04888889 [VAL] 10.02988889 [VAL] 4.568683333 [VAL] 9.522638889 [VAL] 9.531972222 [VAL] 4.674533333 [VAL] 7.067277778 [VAL] 4.523969 [VAL] 9.852083333 [VAL] 7.09375",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] Municipality [VAL] Toledo [VAL] Mariquita [VAL] Mendez [VAL] Piedecuesta [VAL] GirXiao  [VAL] ZAMBRANO [VAL] Colos?13-11-14 [VAL] Colos?11-12-14 [VAL] Santa Marta [VAL] La Paila [VAL] Villavieja [VAL] Colos?11-11-14 [VAL] La Pintada [VAL] Valle del Cauca [VAL] Patia [VAL] Colos?14-11-14 [VAL] Santa Fe de Antioquia [VAL] Piedras_Guataquito [VAL] Jamund?12-05-14 [VAL] Vedillo_Palmarosa",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] species [VAL] 3 [VAL] Platymiscium pinnatum [VAL] Tabebuia rosea [VAL] 7 [VAL] 13 [VAL] Astronium graveolens [VAL] 4 [VAL] 6 [VAL] Hymenaea courbaril [VAL] 14 [VAL] Enterolobium cyclocarpum [VAL] 8 [VAL] 2 [VAL] Swietenia macrophylla [VAL] 1 [VAL] 5 [VAL] Aspidosperma polyneuron [VAL] 15 [VAL] 12 [VAL] Bulnesia arborea",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] TotalHeight [VAL] 30.0 [VAL] 10.0 [VAL] 10.2 [VAL] 13.9 [VAL] 3.1 [VAL] 12.5 [VAL] 9.0 [VAL] 16.4 [VAL] 14.7 [VAL] 8.58 [VAL] 1.0 [VAL] 13.2 [VAL] 23.5 [VAL] 7.0 [VAL] 21.0 [VAL] 7.1 [VAL] 7.9 [VAL] 13.4 [VAL] 7.2 [VAL] 6.3",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] Foliararea_cm2 [VAL] 31.02 [VAL] 202.889771 [VAL] 466.094 [VAL] 315.804 [VAL] 265.095 [VAL] 149.982 [VAL] 32.225 [VAL] 368.794 [VAL] 61.144138 [VAL] 147.87 [VAL] 303.469 [VAL] 95.69 [VAL] 47.77 [VAL] 34.397 [VAL] 179.376 [VAL] 43.217 [VAL] 24.052 [VAL] 27.858 [VAL] 164.828 [VAL] 16.282",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 0.643 [VAL] 0.16 [VAL] 3.22 [VAL] 0.82 [VAL] 0.52 [VAL] 0.331 [VAL] 8.07 [VAL] 0.49 [VAL] 0.9 [VAL] 1.98 [VAL] 3.72 [VAL] 0.244 [VAL] 0.71 [VAL] 3.91 [VAL] 0.123 [VAL] 0.21 [VAL] 10.43 [VAL] 0.96 [VAL] 0.32 [VAL] 0.77",
+    0
+  ],
+  [
+    "[ATT] Genus [VAL] Miconia [VAL] Sapium [VAL] Faramea [VAL] Miconia [VAL] Garcinia [VAL] Sapium [VAL] Dendropanax [VAL] Guatteria [VAL] Guatteria [VAL] Dendropanax [VAL] Ocotea [VAL] Pouteria [VAL] Faramea [VAL] Cordia [VAL] Pouteria [VAL] Guatteria [VAL] Pouteria [VAL] Pouteria [VAL] Ardisia [VAL] Guatteria",
+    "[ATT] wooddensity_branch [VAL] 0.84 [VAL] 0.48 [VAL] 0.32 [VAL] 0.76 [VAL] 0.72 [VAL] 0.68 [VAL] 0.4 [VAL] 0.75 [VAL] 0.67 [VAL] 0.51 [VAL] 0.34 [VAL] 0.5 [VAL] 0.18 [VAL] 0.71 [VAL] 0.61 [VAL] 0.14 [VAL] 0.55 [VAL] 0.8 [VAL] 0.87 [VAL] 0.83",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] x [VAL] -76.09736111 [VAL] -74.20505556 [VAL] -75.35347222 [VAL] -74.2075 [VAL] -74.89241667 [VAL] -77.05386 [VAL] -74.88994444 [VAL] -74.20677778 [VAL] -75.68777778 [VAL] -74.11311111 [VAL] -76.35460833 [VAL] -72.99061111 [VAL] -76.17805556 [VAL] -76.09697222 [VAL] -75.68408333 [VAL] -75.61708333 [VAL] -72.99283333 [VAL] -74.11525 [VAL] -74.19713889 [VAL] -74.20225",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] y [VAL] 10.01938889 [VAL] 11.18991667 [VAL] 4.67845 [VAL] 3.429611111 [VAL] 7.091361111 [VAL] 11.14122222 [VAL] 5.761722222 [VAL] 5.728527778 [VAL] 9.531611111 [VAL] 9.848611111 [VAL] 11.14155556 [VAL] 6.911027778 [VAL] 4.305138889 [VAL] 4.6801 [VAL] 10.04469444 [VAL] 6.528055556 [VAL] 7.066638889 [VAL] 7.066888889 [VAL] 11.29066667 [VAL] 5.763277778",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] Municipality [VAL] Tulua [VAL] Valle del Cauca [VAL] Toledo [VAL] Mendez [VAL] Guamo [VAL] Villavieja [VAL] Olaya [VAL] Jamund?12-05-14 [VAL] Santa Marta [VAL] La Pintada [VAL] Piedecuesta [VAL] Colos?14-11-14 [VAL] La Paila [VAL] Patia [VAL] Vedillo_Palmarosa [VAL] Colos?11-11-14 [VAL] Colos?11-12-14 [VAL] Santa Fe de Antioquia [VAL] Ituango [VAL] ZAMBRANO",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] species [VAL] Bulnesia arborea [VAL] 5 [VAL] 3 [VAL] Platymiscium pinnatum [VAL] Enterolobium cyclocarpum [VAL] Ceiba pentandra [VAL] Bursera simaruba [VAL] Caesalpinia ebano [VAL] 11 [VAL] Hura crepitans [VAL] 15 [VAL] Albizia saman [VAL] 9 [VAL] Aspidosperma polyneuron [VAL] 12 [VAL] Tabebuia rosea [VAL] 13 [VAL] 7 [VAL] 2 [VAL] Swietenia macrophylla",
+    1
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] TotalHeight [VAL] 4.8 [VAL] 22.1 [VAL] 12.0 [VAL] 3.1 [VAL] 18.9 [VAL] 9.2 [VAL] 3.3 [VAL] 3.0 [VAL] 12.8 [VAL] 18.4 [VAL] 6.0 [VAL] 8.58 [VAL] 17.9 [VAL] 9.6 [VAL] 5.2 [VAL] 8.8 [VAL] 12.9 [VAL] 22.3 [VAL] 10.3 [VAL] 16.5",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] Foliararea_cm2 [VAL] 143.55 [VAL] 136.87 [VAL] 181.27 [VAL] 404.2 [VAL] 391.652 [VAL] 130.268 [VAL] 31.02 [VAL] 94.439 [VAL] 221 [VAL] 420.903 [VAL] 185.963 [VAL] 237.889 [VAL] 42.748 [VAL] 19.016 [VAL] 54.389 [VAL] 17.135 [VAL] 203.317 [VAL] 138.802 [VAL] 163.084 [VAL] 145.156",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 1.85 [VAL] 0.87 [VAL] 1.13 [VAL] 7.15 [VAL] 0.29 [VAL] 2.98 [VAL] 5.32 [VAL] 0.36 [VAL] 0.75 [VAL] 1.64 [VAL] 0.74 [VAL] 1.35 [VAL] 0.73 [VAL] 3.67 [VAL] 0.43 [VAL] 1.1 [VAL] 3.6 [VAL] 0.643 [VAL] 0.82 [VAL] 0.645",
+    0
+  ],
+  [
+    "[ATT] Species [VAL] Faramea permagnifolia [VAL] Dendropanax ravenii [VAL] Faramea occidentalis [VAL] Ocotea mollifolia [VAL] Guatteria pudica [VAL] Sapium allenii [VAL] Garcinia aguilarii [VAL] Cordia liesneri [VAL] Chrysochlamys glauca [VAL] Pouteria lecytidicarpa [VAL] Unonopsis osae [VAL] Miconia osaensis [VAL] Ocotea rivularis [VAL] Guatteria amplifolia [VAL] Guatteria rostrata [VAL] Miconia dissitinervia [VAL] Protium panamense [VAL] Miconia donaeana [VAL] Unonopsis theobromifolia [VAL] Guatteria chiriquiensis",
+    "[ATT] wooddensity_branch [VAL] 0.9 [VAL] 0.85 [VAL] 0.77 [VAL] 0.34 [VAL] 0.64 [VAL] 0.4 [VAL] 0.35 [VAL] 0.88 [VAL] 0.44 [VAL] 0.22 [VAL] 0.76 [VAL] 0.51 [VAL] 0.92 [VAL] 0.14 [VAL] 0.43 [VAL] 0.6 [VAL] 0.29 [VAL] 0.28 [VAL] 0.61 [VAL] 0.91",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] x [VAL] -72.98980556 [VAL] -75.83302778 [VAL] -74.20494444 [VAL] -74.89583333 [VAL] -74.87341667 [VAL] -73.16980556 [VAL] -76.16975 [VAL] -74.20672222 [VAL] -74.89652778 [VAL] -77.13505 [VAL] -72.99075 [VAL] -74.89586111 [VAL] -74.90133333 [VAL] -75.83277789 [VAL] -74.86933333 [VAL] -75.34175 [VAL] -75.83183333 [VAL] -74.87166667 [VAL] -76.16744444 [VAL] -75.83304065",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] y [VAL] 4.687866667 [VAL] 3.204527778 [VAL] 6.526 [VAL] 9.544833333 [VAL] 11.14169722 [VAL] 6.821416667 [VAL] 10.05455556 [VAL] 5.747833333 [VAL] 9.856194444 [VAL] 7.083305556 [VAL] 10.03163889 [VAL] 6.831222222 [VAL] 9.854277778 [VAL] 9.529472222 [VAL] 9.892333333 [VAL] 6.523218679 [VAL] 6.52435908 [VAL] 9.901888889 [VAL] 3.430583333 [VAL] 3.429861111",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] Municipality [VAL] Mendez [VAL] Piedras_Guataquito [VAL] Santa Fe de Antioquia [VAL] Guamo [VAL] La Pintada [VAL] La Paila [VAL] Vedillo_Palmarosa [VAL] Mariquita [VAL] Patia [VAL] ZAMBRANO [VAL] Villavieja [VAL] Santa Marta [VAL] Olaya [VAL] Piedecuesta [VAL] Jamund?12-05-14 [VAL] Colos?13-11-14 [VAL] Colos?11-11-14 [VAL] Colos?11-12-14 [VAL] Toledo [VAL] Colos?14-11-14",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] species [VAL] Aspidosperma polyneuron [VAL] 6 [VAL] Bursera simaruba [VAL] Swietenia macrophylla [VAL] 7 [VAL] Caesalpinia ebano [VAL] Hymenaea courbaril [VAL] Ceiba pentandra [VAL] 9 [VAL] 1 [VAL] Astronium graveolens [VAL] Platymiscium pinnatum [VAL] 14 [VAL] 13 [VAL] 2 [VAL] Enterolobium cyclocarpum [VAL] Cedrela odorata [VAL] 11 [VAL] Tabebuia rosea [VAL] 4",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] TotalHeight [VAL] 13.2 [VAL] 19.4 [VAL] 7.1 [VAL] 14.5 [VAL] 2.3 [VAL] 24.3 [VAL] 7.2 [VAL] 8.2 [VAL] 11.9 [VAL] 18.9 [VAL] 22.2 [VAL] 10.2 [VAL] 11.6 [VAL] 12.7 [VAL] 6.8 [VAL] 9.95 [VAL] 15.2 [VAL] 25.1 [VAL] 3.7 [VAL] 7.6",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] Foliararea_cm2 [VAL] 276.14 [VAL] 308.536 [VAL] 83.342 [VAL] 35.768 [VAL] 297.687 [VAL] 118.651 [VAL] 199.554 [VAL] 47.033 [VAL] 133.992 [VAL] 169.726 [VAL] 191.334 [VAL] 119.31 [VAL] 78.412 [VAL] 52.548 [VAL] 79.448 [VAL] 42.59 [VAL] 113.195918 [VAL] 87.56 [VAL] 138.805317 [VAL] 72.145",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 0.244 [VAL] 4.1 [VAL] 2.75 [VAL] 1.18 [VAL] 0.395 [VAL] 0.614 [VAL] 4.11 [VAL] 3.29 [VAL] 4.17 [VAL] 0.57 [VAL] 3.91 [VAL] 0.667 [VAL] 0.334 [VAL] 0.643 [VAL] 0.75 [VAL] 5.56 [VAL] 0.44 [VAL] 3.01 [VAL] 0.68 [VAL] 3.0",
+    0
+  ],
+  [
+    "[ATT] Wood_Specific_Gravity [VAL] 0.609 [VAL] 0.714 [VAL] 0.426 [VAL] 0.636 [VAL] 0.725 [VAL] 0.566 [VAL] 0.445 [VAL] 0.309 [VAL] 0.475 [VAL] 0.857 [VAL] 0.68 [VAL] 0.424 [VAL] 0.653 [VAL] 0.681 [VAL] 0.532 [VAL] 0.563 [VAL] 0.716 [VAL] 0.41 [VAL] 0.342 [VAL] 0.623",
+    "[ATT] wooddensity_branch [VAL] 0.43 [VAL] 0.64 [VAL] 0.85 [VAL] 0.28 [VAL] 0.56 [VAL] 0.5 [VAL] 0.65 [VAL] 0.18 [VAL] 0.44 [VAL] 0.79 [VAL] 0.45 [VAL] 0.92 [VAL] 0.63 [VAL] 0.59 [VAL] 0.91 [VAL] 0.22 [VAL] 0.66 [VAL] 0.34 [VAL] 0.39 [VAL] 0.75",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] x [VAL] -75.69244444 [VAL] -75.34494444 [VAL] -75.34175 [VAL] -74.89291667 [VAL] -75.83294444 [VAL] -74.86597222 [VAL] -74.87255556 [VAL] -72.98141667 [VAL] -76.09736111 [VAL] -74.90433333 [VAL] -74.97133333 [VAL] -74.20541667 [VAL] -73.16844444 [VAL] -74.20447222 [VAL] -74.11511111 [VAL] -75.80430002 [VAL] -74.86697222 [VAL] -74.88994444 [VAL] -74.91655 [VAL] -75.83544444",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] y [VAL] 6.526027778 [VAL] 6.844944444 [VAL] 6.818888889 [VAL] 5.725055556 [VAL] 3.204916667 [VAL] 4.028944444 [VAL] 9.534027778 [VAL] 5.726222222 [VAL] 6.52521377 [VAL] 7.066805556 [VAL] 6.525377058 [VAL] 6.526679559 [VAL] 5.763277778 [VAL] 9.52675 [VAL] 9.540944444 [VAL] 6.647027778 [VAL] 7.088333333 [VAL] 6.524305779 [VAL] 3.184833333 [VAL] 11.28838889",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] Municipality [VAL] El Guamo [VAL] Tulua [VAL] La Paila [VAL] Toledo [VAL] Jamund?12-05-14 [VAL] Olaya [VAL] La Pintada [VAL] Vedillo_Palmarosa [VAL] Piedras_Guataquito [VAL] ZAMBRANO [VAL] Colos?14-11-14 [VAL] Mendez [VAL] GirXiao  [VAL] Colos?11-12-14 [VAL] Colos?13-11-14 [VAL] Ituango [VAL] Colos?11-11-14 [VAL] Guamo [VAL] Patia [VAL] Mariquita",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] species [VAL] Bursera simaruba [VAL] Hura crepitans [VAL] Cedrela odorata [VAL] 14 [VAL] Albizia saman [VAL] 7 [VAL] 4 [VAL] Hymenaea courbaril [VAL] 13 [VAL] 15 [VAL] Aspidosperma polyneuron [VAL] Platymiscium pinnatum [VAL] 5 [VAL] 10 [VAL] 2 [VAL] 12 [VAL] Swietenia macrophylla [VAL] Tabebuia rosea [VAL] 9 [VAL] 1",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] TotalHeight [VAL] 22.1 [VAL] 5.2 [VAL] 17.8 [VAL] 5.9 [VAL] 12.4 [VAL] 6.0 [VAL] 21.5 [VAL] 22.8 [VAL] 26.0 [VAL] 8.5 [VAL] 26.9 [VAL] 1.3 [VAL] 15.8 [VAL] 14.1 [VAL] 7.1 [VAL] 9.4 [VAL] 23.9 [VAL] 21.7 [VAL] 5.4 [VAL] 3.0",
+    1
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] Foliararea_cm2 [VAL] 111.281 [VAL] 143.165 [VAL] 152.069 [VAL] 118.146 [VAL] 270.37 [VAL] 207.966 [VAL] 42.748 [VAL] 59.877 [VAL] 113.026 [VAL] 58.494 [VAL] 158.663 [VAL] 83.1 [VAL] 312.822 [VAL] 135.043 [VAL] 214.656 [VAL] 47.406 [VAL] 58.501 [VAL] 23,713 [VAL] 27.335 [VAL] 141.84",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 0.39 [VAL] 7.58 [VAL] 3.26 [VAL] 0.55 [VAL] 0.94 [VAL] 0.61 [VAL] 3.6 [VAL] 6.2 [VAL] 0.394 [VAL] 0.95 [VAL] 1.18 [VAL] 8.07 [VAL] 0.335 [VAL] 0.606 [VAL] 0.794 [VAL] 5.17 [VAL] 1.8 [VAL] 1.66 [VAL] 0.69 [VAL] 3.59",
+    0
+  ],
+  [
+    "[ATT] Tree_height_(m) [VAL] 24.0 [VAL] 5.3 [VAL] 5.4 [VAL] 4.3 [VAL] 17.0 [VAL] 9.9 [VAL] 11.2 [VAL] 18.1 [VAL] 16.4 [VAL] 20.4 [VAL] 11.9 [VAL] 11.1 [VAL] 14.3 [VAL] 7.9 [VAL] 14.1 [VAL] 19.5 [VAL] 1.8 [VAL] 17.8 [VAL] 13.3 [VAL] 12.5",
+    "[ATT] wooddensity_branch [VAL] 0.27 [VAL] 0.8 [VAL] 0.41 [VAL] 0.79 [VAL] 0.9 [VAL] 0.29 [VAL] 0.51 [VAL] 0.23 [VAL] 0.83 [VAL] 0.59 [VAL] 0.47 [VAL] 0.44 [VAL] 0.82 [VAL] 0.45 [VAL] 0.69 [VAL] 0.36 [VAL] 0.87 [VAL] 0.66 [VAL] 0.0 [VAL] 0.28",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] x [VAL] -74.86969444 [VAL] -75.68116667 [VAL] -72.98141667 [VAL] -75.62072222 [VAL] -74.11952778 [VAL] -75.62516667 [VAL] -75.68238889 [VAL] -75.62372222 [VAL] -72.97986111 [VAL] -75.35205556 [VAL] -76.09197222 [VAL] -75.80525691 [VAL] -75.83422222 [VAL] -75.34097222 [VAL] -72.99083333 [VAL] -72.99116667 [VAL] -74.19658333 [VAL] -76.10836111 [VAL] -77.13612 [VAL] -74.91705556",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] y [VAL] 9.522333333 [VAL] 11.28530556 [VAL] 6.524795755 [VAL] 11.14291667 [VAL] 11.14466667 [VAL] 10.01905556 [VAL] 9.533777778 [VAL] 10.05227778 [VAL] 4.280972222 [VAL] 11.14486111 [VAL] 6.85125 [VAL] 3.162111111 [VAL] 6.946527778 [VAL] 7.083222222 [VAL] 6.855916667 [VAL] 5.729305556 [VAL] 7.092305556 [VAL] 9.536638889 [VAL] 10.032 [VAL] 4.6801",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] Municipality [VAL] Guamo [VAL] El Guamo [VAL] Toledo [VAL] Villavieja [VAL] Olaya [VAL] ZAMBRANO [VAL] Vedillo_Palmarosa [VAL] Mendez [VAL] Piedras_Guataquito [VAL] Jamund?12-05-14 [VAL] GirXiao  [VAL] Santa Fe de Antioquia [VAL] La Paila [VAL] Piedecuesta [VAL] Valle del Cauca [VAL] Mariquita [VAL] Colos?11-12-14 [VAL] Ituango [VAL] Colos?13-11-14 [VAL] Patia",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] species [VAL] Enterolobium cyclocarpum [VAL] 1 [VAL] Bursera simaruba [VAL] Hura crepitans [VAL] 15 [VAL] Tabebuia rosea [VAL] Cedrela odorata [VAL] 12 [VAL] 14 [VAL] 11 [VAL] Bulnesia arborea [VAL] Albizia saman [VAL] Platymiscium pinnatum [VAL] 6 [VAL] Swietenia macrophylla [VAL] Caesalpinia ebano [VAL] 3 [VAL] 7 [VAL] Aspidosperma polyneuron [VAL] 8",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] TotalHeight [VAL] 25.1 [VAL] 22.1 [VAL] 4.3 [VAL] 8.55 [VAL] 4.8 [VAL] 8.8 [VAL] 22.8 [VAL] 8.4 [VAL] 21.0 [VAL] 25.7 [VAL] 25.0 [VAL] 1.0 [VAL] 5.3 [VAL] 12.2 [VAL] 22.2 [VAL] 1.3 [VAL] 18.8 [VAL] 6.8 [VAL] 17.9 [VAL] 8.9",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] Foliararea_cm2 [VAL] 111.593 [VAL] 31.16 [VAL] 469.4 [VAL] 260.16 [VAL] 24.417 [VAL] 99.703 [VAL] 36.031 [VAL] 58.34 [VAL] 184.74 [VAL] 162.079 [VAL] 295.924 [VAL] 47.027 [VAL] 140.753 [VAL] 39.027 [VAL] 197.097 [VAL] 125.272 [VAL] 391.259415 [VAL] 215.391995 [VAL] 62.909 [VAL] 57.545",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 1.13 [VAL] 2.95 [VAL] 0.394 [VAL] 6.2 [VAL] 1.66 [VAL] 0.92 [VAL] 5.56 [VAL] 0.19 [VAL] 1.88 [VAL] 0.239 [VAL] 0.686 [VAL] 0.618 [VAL] 8.07 [VAL] 0.94 [VAL] 0.81 [VAL] 2.98 [VAL] 0.33 [VAL] 0.99 [VAL] 0.39 [VAL] 4.1",
+    0
+  ],
+  [
+    "[ATT] Slope(degrees) [VAL] 0.0 [VAL] 0.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 20.0 [VAL] 10.0 [VAL] 5.0 [VAL] 10.0 [VAL] 30.0 [VAL] 30.0 [VAL] 10.0 [VAL] 5.0 [VAL] 0.0 [VAL] 60.0 [VAL] 10.0 [VAL] 20.0 [VAL] 10.0 [VAL] 10.0 [VAL] 70.0",
+    "[ATT] wooddensity_branch [VAL] 0.49 [VAL] 1.0 [VAL] 0.42 [VAL] 0.69 [VAL] 0.83 [VAL] 0.31 [VAL] 0.79 [VAL] 0.44 [VAL] 0.91 [VAL] 0.61 [VAL] 0.75 [VAL] 0.86 [VAL] 0.78 [VAL] 0.53 [VAL] 0.4 [VAL] 0.68 [VAL] 0.59 [VAL] 0.5 [VAL] 0.17 [VAL] 0.72",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] x [VAL] -74.21030556 [VAL] -74.86630556 [VAL] -74.87355556 [VAL] -75.69119444 [VAL] -76.16997222 [VAL] -74.89730556 [VAL] -74.90352778 [VAL] -74.20583333 [VAL] -74.92558333 [VAL] -76.09197222 [VAL] -74.89423333 [VAL] -74.19713889 [VAL] -74.90380556 [VAL] -75.61561111 [VAL] -74.20736111 [VAL] -72.98905556 [VAL] -75.83275 [VAL] -75.34075 [VAL] -74.89291667 [VAL] -74.92208333",
+    1
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] y [VAL] 3.160027778 [VAL] 5.725111111 [VAL] 4.282388889 [VAL] 10.04316667 [VAL] 10.05511111 [VAL] 2.06929 [VAL] 6.819083333 [VAL] 11.14411111 [VAL] 5.742833333 [VAL] 11.28530556 [VAL] 6.523256048 [VAL] 5.724583333 [VAL] 10.05558333 [VAL] 11.14338889 [VAL] 5.168766667 [VAL] 7.083055556 [VAL] 11.28969444 [VAL] 9.855472222 [VAL] 9.897805556 [VAL] 9.881694444",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] Municipality [VAL] Mendez [VAL] Santa Marta [VAL] Colos?11-12-14 [VAL] Jamund?12-05-14 [VAL] Colos?11-11-14 [VAL] Ituango [VAL] Colos?13-11-14 [VAL] Vedillo_Palmarosa [VAL] Villavieja [VAL] El Guamo [VAL] Valle del Cauca [VAL] La Paila [VAL] Colos?14-11-14 [VAL] Tulua [VAL] Santa Fe de Antioquia [VAL] Guamo [VAL] ZAMBRANO [VAL] Toledo [VAL] GirXiao  [VAL] Mariquita",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] species [VAL] 14 [VAL] 11 [VAL] 15 [VAL] Enterolobium cyclocarpum [VAL] 4 [VAL] 6 [VAL] Bulnesia arborea [VAL] 2 [VAL] Albizia saman [VAL] 13 [VAL] Platymiscium pinnatum [VAL] Hura crepitans [VAL] Caesalpinia ebano [VAL] 10 [VAL] 3 [VAL] Tabebuia rosea [VAL] Swietenia macrophylla [VAL] 7 [VAL] Hymenaea courbaril [VAL] 5",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] TotalHeight [VAL] 8.8 [VAL] 22.0 [VAL] 14.5 [VAL] 7.3 [VAL] 0.8 [VAL] 3.7 [VAL] 9.0 [VAL] 12.0 [VAL] 5.5 [VAL] 3.8 [VAL] 3.2 [VAL] 6.9 [VAL] 5.1 [VAL] 3.0 [VAL] 15.2 [VAL] 10.3 [VAL] 5.6 [VAL] 10.1 [VAL] 12.3 [VAL] 2.9",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] Foliararea_cm2 [VAL] 76.839 [VAL] 40.865576 [VAL] 39.26 [VAL] 229 [VAL] 244.32 [VAL] 101.088 [VAL] 144.717 [VAL] 45.963 [VAL] 369.21293 [VAL] 26.583 [VAL] 184.409 [VAL] 76.469 [VAL] 29.703 [VAL] 90.524 [VAL] 125.29 [VAL] 158.042986 [VAL] 158.65898 [VAL] 5.52 [VAL] 177.378 [VAL] 144.508",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 0.5 [VAL] 0.21 [VAL] 6.67 [VAL] 1.02 [VAL] 5.54 [VAL] 0.75 [VAL] 2.35 [VAL] 0.82 [VAL] 1.98 [VAL] 0.334 [VAL] 0.47 [VAL] 0.794 [VAL] 5.32 [VAL] 0.394 [VAL] 0.88 [VAL] 0.63 [VAL] 3.01 [VAL] 1.17 [VAL] 1.05 [VAL] 0.852",
+    0
+  ],
+  [
+    "[ATT] Longitude [VAL] -83.20098404 [VAL] -83.58135455 [VAL] -83.53069793 [VAL] -83.21375529 [VAL] -83.52446951 [VAL] -83.20880402 [VAL] -83.1976384 [VAL] -83.33411397 [VAL] -83.57457913 [VAL] -83.57957684 [VAL] -83.56372624 [VAL] -83.51047592 [VAL] -83.20833333 [VAL] -83.41280714 [VAL] -83.51621191 [VAL] -83.21515105 [VAL] -83.52677981 [VAL] -83.57554648 [VAL] -83.27065316 [VAL] -83.33476927",
+    "[ATT] wooddensity_branch [VAL] 0.37 [VAL] 0.93 [VAL] 0.83 [VAL] 0.49 [VAL] 0.64 [VAL] 0.61 [VAL] 0.45 [VAL] 0.9 [VAL] 0.51 [VAL] 0.7 [VAL] 0.23 [VAL] 0.35 [VAL] 0.73 [VAL] 0.81 [VAL] 0.72 [VAL] 0.56 [VAL] 0.4 [VAL] 0.22 [VAL] 0.67 [VAL] 0.91",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] x [VAL] -74.11230556 [VAL] -74.93161111 [VAL] -75.25175 [VAL] -74.90377778 [VAL] -74.20436111 [VAL] -75.82309218 [VAL] -74.11125 [VAL] -75.34416667 [VAL] -75.68805556 [VAL] -74.89175 [VAL] -74.20461111 [VAL] -74.20216667 [VAL] -75.68794444 [VAL] -74.20675 [VAL] -74.20991667 [VAL] -74.90386111 [VAL] -76.59383333 [VAL] -74.89011111 [VAL] -76.158 [VAL] -75.62038889",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] y [VAL] 4.268111111 [VAL] 11.2855 [VAL] 10.05230556 [VAL] 7.083083333 [VAL] 9.882055556 [VAL] 5.730166667 [VAL] 9.904194444 [VAL] 11.14180556 [VAL] 2.01604 [VAL] 6.841333333 [VAL] 3.184833333 [VAL] 3.1845 [VAL] 11.28636111 [VAL] 6.824777778 [VAL] 6.838416667 [VAL] 6.819111111 [VAL] 3.429583333 [VAL] 5.762972222 [VAL] 9.544833333 [VAL] 11.28927778",
+    1
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] Municipality [VAL] Vedillo_Palmarosa [VAL] Colos?11-11-14 [VAL] La Pintada [VAL] Piedras_Guataquito [VAL] Mariquita [VAL] Valle del Cauca [VAL] Piedecuesta [VAL] Colos?14-11-14 [VAL] GirXiao  [VAL] Santa Marta [VAL] El Guamo [VAL] Olaya [VAL] Colos?11-12-14 [VAL] La Paila [VAL] Jamund?12-05-14 [VAL] Mendez [VAL] Villavieja [VAL] Tulua [VAL] Patia [VAL] Ituango",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] species [VAL] Ceiba pentandra [VAL] Platymiscium pinnatum [VAL] 14 [VAL] Hymenaea courbaril [VAL] 11 [VAL] Hura crepitans [VAL] Enterolobium cyclocarpum [VAL] 3 [VAL] 15 [VAL] Bulnesia arborea [VAL] Swietenia macrophylla [VAL] Cedrela odorata [VAL] Albizia saman [VAL] 5 [VAL] 9 [VAL] 13 [VAL] 1 [VAL] 7 [VAL] 4 [VAL] 12",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] TotalHeight [VAL] 8.6 [VAL] 18.0 [VAL] 4.0 [VAL] 10.8 [VAL] 21.7 [VAL] 17.6 [VAL] 18.4 [VAL] 10.0 [VAL] 26.8 [VAL] 9.8 [VAL] 10.9 [VAL] 8.0 [VAL] 22.1 [VAL] 26.0 [VAL] 14.9 [VAL] 3.7 [VAL] 17.4 [VAL] 22.5 [VAL] 7.0 [VAL] 18.8",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] Foliararea_cm2 [VAL] 178.56 [VAL] 39.13 [VAL] 70.564284 [VAL] 101.088 [VAL] 116.471 [VAL] 158.101887 [VAL] 163.964 [VAL] 611.87 [VAL] 51.479 [VAL] 286.284719 [VAL] 123.221 [VAL] 153.502 [VAL] 43.082 [VAL] 83.517 [VAL] 82.889 [VAL] 170.83 [VAL] 214.403 [VAL] 58.659 [VAL] 106.536 [VAL] 102.23",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 0.58 [VAL] 3.17 [VAL] 1.66 [VAL] 0.36 [VAL] 0.373 [VAL] 0.62 [VAL] 0.26 [VAL] 0.33 [VAL] 1.9 [VAL] 0.93 [VAL] 2.57 [VAL] 0.79 [VAL] 2.95 [VAL] 1.01 [VAL] 0.374 [VAL] 0.852 [VAL] 1.52 [VAL] 0.38 [VAL] 2.5 [VAL] 4.66",
+    0
+  ],
+  [
+    "[ATT] Latitude [VAL] 8.676689006 [VAL] 8.674826548 [VAL] 8.678699238 [VAL] 8.665579967 [VAL] 8.678428419 [VAL] 8.415205311 [VAL] 8.700787397 [VAL] 8.679646561 [VAL] 8.72829789 [VAL] 8.733137101 [VAL] 8.71753511 [VAL] 8.719296651 [VAL] 8.704798389 [VAL] 8.718548063 [VAL] 8.763639433 [VAL] 8.67964187 [VAL] 8.705352601 [VAL] 8.707741667 [VAL] 8.705377998 [VAL] 8.680216866",
+    "[ATT] wooddensity_branch [VAL] 0.31 [VAL] 0.6 [VAL] 0.67 [VAL] 0.45 [VAL] 0.68 [VAL] 0.5 [VAL] 0.41 [VAL] 0.42 [VAL] 0.38 [VAL] 0.58 [VAL] 0.0 [VAL] 0.4 [VAL] 0.66 [VAL] 0.85 [VAL] 0.81 [VAL] 0.43 [VAL] 0.23 [VAL] 0.77 [VAL] 0.57 [VAL] 0.64",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] x [VAL] -72.98383333 [VAL] -76.16966667 [VAL] -74.89413889 [VAL] -76.59297222 [VAL] -75.69030556 [VAL] -76.09638889 [VAL] -75.82657552 [VAL] -75.34902778 [VAL] -76.16475 [VAL] -75.8149352 [VAL] -74.11505556 [VAL] -75.34063889 [VAL] -76.16975 [VAL] -74.87347222 [VAL] -75.83477778 [VAL] -77.13654 [VAL] -74.19683333 [VAL] -75.3495 [VAL] -74.88994444 [VAL] -75.83113889",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] y [VAL] 10.04325 [VAL] 9.546027778 [VAL] 7.0895 [VAL] 9.890194444 [VAL] 7.067388889 [VAL] 6.523528944 [VAL] 11.14086111 [VAL] 5.7335 [VAL] 6.831222222 [VAL] 6.528111111 [VAL] 6.52775 [VAL] 6.838416667 [VAL] 10.03022222 [VAL] 5.72525 [VAL] 9.84975 [VAL] 6.819972222 [VAL] 7.083833333 [VAL] 10.02922222 [VAL] 6.524833333 [VAL] 6.911027778",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] Municipality [VAL] Villavieja [VAL] Toledo [VAL] Santa Marta [VAL] Valle del Cauca [VAL] Colos?11-11-14 [VAL] El Guamo [VAL] Ituango [VAL] Colos?11-12-14 [VAL] ZAMBRANO [VAL] Piedras_Guataquito [VAL] Jamund?12-05-14 [VAL] Mendez [VAL] Olaya [VAL] Colos?14-11-14 [VAL] Colos?13-11-14 [VAL] Mariquita [VAL] GirXiao  [VAL] Patia [VAL] Santa Fe de Antioquia [VAL] Vedillo_Palmarosa",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] species [VAL] Bulnesia arborea [VAL] Albizia saman [VAL] 14 [VAL] 8 [VAL] Bursera simaruba [VAL] 2 [VAL] 4 [VAL] 12 [VAL] 5 [VAL] Astronium graveolens [VAL] Hymenaea courbaril [VAL] Enterolobium cyclocarpum [VAL] Hura crepitans [VAL] 11 [VAL] 9 [VAL] Platymiscium pinnatum [VAL] 3 [VAL] 10 [VAL] 15 [VAL] 1",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] TotalHeight [VAL] 5.3 [VAL] 7.1 [VAL] 13.3 [VAL] 9.0 [VAL] 2.9 [VAL] 23.9 [VAL] 3.0 [VAL] 15.4 [VAL] 11.6 [VAL] 1.4 [VAL] 4.1 [VAL] 18.3 [VAL] 13.7 [VAL] 15.8 [VAL] 4.0 [VAL] 10.9 [VAL] 1.3 [VAL] 8.55 [VAL] 25.8 [VAL] 16.4",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] Foliararea_cm2 [VAL] 248.723495 [VAL] 58.227 [VAL] 260.16 [VAL] 279.314 [VAL] 303.344 [VAL] 62.674 [VAL] 85.807 [VAL] 65.488 [VAL] 23.768 [VAL] 6.8 [VAL] 133.49 [VAL] 21.471 [VAL] 127.355 [VAL] 168.409 [VAL] 212.309 [VAL] 135.255694 [VAL] 216.581 [VAL] 201.35 [VAL] 171.812265 [VAL] 96.252",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] wooddensity_core_g/cm3 [VAL] 0.394 [VAL] 0.324 [VAL] 0.32 [VAL] 0.77 [VAL] 3.6 [VAL] 0.49 [VAL] 4.28 [VAL] 3.09 [VAL] 0.25 [VAL] 3.42 [VAL] 6.67 [VAL] 1.06 [VAL] 3.35 [VAL] 0.57 [VAL] 0.22 [VAL] 4.1 [VAL] 2.51 [VAL] 0.31 [VAL] 2.42 [VAL] 3.91",
+    0
+  ],
+  [
+    "[ATT] Observation [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole [VAL] SLA meassured with petiole",
+    "[ATT] wooddensity_branch [VAL] 0.8 [VAL] 0.52 [VAL] 0.84 [VAL] 0.77 [VAL] 0.66 [VAL] 0.39 [VAL] 0.65 [VAL] 0.7 [VAL] 0.37 [VAL] 0.91 [VAL] 0.62 [VAL] 0.47 [VAL] 0.9 [VAL] 0.38 [VAL] 0.27 [VAL] 0.71 [VAL] 0.41 [VAL] 1.0 [VAL] 2.75 [VAL] 0.68",
+    0
+  ]
+]

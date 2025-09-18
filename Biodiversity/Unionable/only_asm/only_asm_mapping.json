@@ -1,0 +1,82 @@
+{
+    "matches": [
+        {
+            "source_table": "only_asm_source",
+            "source_column": "id",
+            "target_table": "only_asm_target",
+            "target_column": "id"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "order",
+            "target_table": "only_asm_target",
+            "target_column": "order"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "genus",
+            "target_table": "only_asm_target",
+            "target_column": "Gen"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "subgenus",
+            "target_table": "only_asm_target",
+            "target_column": "Subgen"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "superorder",
+            "target_table": "only_asm_target",
+            "target_column": "superorder"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "infraorder",
+            "target_table": "only_asm_target",
+            "target_column": "infraorder"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "distributionNotes",
+            "target_table": "only_asm_target",
+            "target_column": "Dist Notes"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "iucnStatus",
+            "target_table": "only_asm_target",
+            "target_column": "IUCN"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "tribe",
+            "target_table": "only_asm_target",
+            "target_column": "tribe"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "specificEpithet",
+            "target_table": "only_asm_target",
+            "target_column": "specificEpithet"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "suborder",
+            "target_table": "only_asm_target",
+            "target_column": "suborder"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "family",
+            "target_table": "only_asm_target",
+            "target_column": "domestic"
+        },
+        {
+            "source_table": "only_asm_source",
+            "source_column": "flag",
+            "target_table": "only_asm_target",
+            "target_column": "flagged"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "matches": [
+        {
+            "source_table": "combine_tree_info_source",
+            "source_column": "Species",
+            "target_table": "combine_tree_info_target",
+            "target_column": "species"
+        },
+        {
+            "source_table": "combine_tree_info_source",
+            "source_column": "Tree_height_(m)",
+            "target_table": "combine_tree_info_target",
+            "target_column": "TotalHeight"
+        },
+        {
+            "source_table": "combine_tree_info_source",
+            "source_column": "Longitude",
+            "target_table": "combine_tree_info_target",
+            "target_column": "x"
+        },
+        {
+            "source_table": "combine_tree_info_source",
+            "source_column": "Latitude",
+            "target_table": "combine_tree_info_target",
+            "target_column": "y"
+        }
+    ]
+}

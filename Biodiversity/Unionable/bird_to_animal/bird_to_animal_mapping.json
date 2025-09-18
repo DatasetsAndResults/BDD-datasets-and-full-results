@@ -1,0 +1,40 @@
+{
+    "matches": [
+        {
+            "source_table": "bird_to_animal_source",
+            "source_column": "name",
+            "target_table": "bird_to_animal_target",
+            "target_column": "Name"
+        },
+        {
+            "source_table": "bird_to_animal_source",
+            "source_column": "species",
+            "target_table": "asmmdd_and_bc_target",
+            "target_column": "Species"
+        },
+        {
+            "source_table": "bird_to_animal_source",
+            "source_column": "family",
+            "target_table": "asmmdd_and_bc_target",
+            "target_column": "Family"
+        },
+        {
+            "source_table": "bird_to_animal_source",
+            "source_column": "place_of_found",
+            "target_table": "asmmdd_and_bc_target",
+            "target_column": "Distribution"
+        },
+        {
+            "source_table": "bird_to_animal_source",
+            "source_column": "diet",
+            "target_table": "asmmdd_and_bc_target",
+            "target_column": "Diet"
+        },
+        {
+            "source_table": "bird_to_animal_source",
+            "source_column": "weight_kg",
+            "target_table": "asmmdd_and_bc_target",
+            "target_column": "Weight"
+        }
+    ]
+}

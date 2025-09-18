@@ -1,0 +1,40 @@
+{
+    "matches": [
+        {
+            "source_table": "only_nysbc_source",
+            "source_column": "Common Name",
+            "target_table": "only_nysbc_target",
+            "target_column": "ComNa"
+        },
+        {
+            "source_table": "only_nysbc_source",
+            "source_column": "Taxonomic Subgroup",
+            "target_table": "only_nysbc_target",
+            "target_column": "TaxonSu"
+        },
+        {
+            "source_table": "only_nysbc_source",
+            "source_column": "Global Conservation Rank",
+            "target_table": "only_nysbc_target",
+            "target_column": "GloConseRa"
+        },
+        {
+            "source_table": "only_nysbc_source",
+            "source_column": "State Conservation Rank",
+            "target_table": "only_nysbc_target",
+            "target_column": "StConserR"
+        },
+        {
+            "source_table": "only_nysbc_source",
+            "source_column": "Category",
+            "target_table": "only_nysbc_target",
+            "target_column": "Cate"
+        },
+        {
+            "source_table": "only_nysbc_source",
+            "source_column": "Scientific Name",
+            "target_table": "only_nysbc_target",
+            "target_column": "ScieN"
+        }
+    ]
+}

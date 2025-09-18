@@ -1,0 +1,52 @@
+{
+    "matches": [
+		{
+            "source_table": "bio_distribution_source",
+            "source_column": "id",
+            "target_table": "bio_distribution_target",
+            "target_column": "occurrence"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "sciName",
+            "target_table": "bio_distribution_target",
+            "target_column": "sciname"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "family",
+            "target_table": "bio_distribution_target",
+            "target_column": "familyname"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "countryDistribution",
+            "target_table": "bio_distribution_target",
+            "target_column": "nativeregion"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "typeLocalityLatitude",
+            "target_table": "bio_distribution_target",
+            "target_column": "DecimalLat"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "typeLocalityLongitude",
+            "target_table": "bio_distribution_target",
+            "target_column": "DecimalLon"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "authoritySpeciesYear",
+            "target_table": "bio_distribution_target",
+            "target_column": "year"
+        },
+        {
+            "source_table": "bio_distribution_source",
+            "source_column": "authoritySpeciesAuthor",
+            "target_table": "bio_distribution_target",
+            "target_column": "collector"
+        }
+    ]
+}
