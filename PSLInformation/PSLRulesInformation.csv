@@ -1,13 +1,13 @@
 Rules content,Rules type,Rules description
 "8: AGG_CUTOFF(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Core Matching Rules,Higher cutoff aggregated similarity supports a match.
 "6: SIM_EQ1_ANY(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Core Matching Rules,"If any base matcher or the aggregate equals 1.0, it supports a match."
-"7: MARGIN_TOP1_TOP2(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Stability and ranking rules,"A larger row margin supports a match, where the row margin is defined on the cutoff aggregated similarity matrix as the difference between the rowâ€™s Top-1 and Top-2 similarities, assigned only at the rowâ€™s Top-1 position."
-"7: BIDIR_TOP1(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Stability and ranking rules,Bidirectional Top-1 (each is the otherâ€™s Top-1) supports a match.
+"7: MARGIN_TOP1_TOP2(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Stability and ranking rules,"A larger row margin supports a match, where the row margin is defined on the cutoff aggregated similarity matrix as the difference between the row¡¯s Top-1 and Top-2 similarities, assigned only at the row¡¯s Top-1 position."
+"7: BIDIR_TOP1(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Stability and ranking rules,Bidirectional Top-1 (each is the other¡¯s Top-1) supports a match.
 "6: COMPETITOR_GAP(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Stability and ranking rules,"A larger competitor gap supports a match; the competitor gap is the mean of the row margin and the column margin at the pair, with the column margin defined analogously on the column-wise ranking in the cutoff matrix."
 "7: HIGH_MARGIN(T,I,J) & BIDIR_TOP1(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Stability and ranking rules,"High margin together with bidirectional Top-1 supports a match, where high margin indicates the row margin is above the 80th-percentile threshold across rows."
 "6: COMMITTEE_AGREE_K(T,I,J) & AGG_CUTOFF(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Consensus rules,"Given committee agreement, higher cutoff aggregated similarity supports a match."
 "7: MAJ_NONZERO_AFTER(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Consensus rules,A cutoff majority of categories above the non-zero threshold supports a match.
-"6: MAJ_NONZERO_AFTER(T,I,J) & BIDIR_TOP1(T,I,J) & MARGIN_TOP1_TOP2(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Consensus rules,"Given majority non-zero and bidirectional Top-1, a larger row margin (Top-1 minus Top-2 in the cutoff similarity row, assigned at the rowâ€™s Top-1) supports a match."
+"6: MAJ_NONZERO_AFTER(T,I,J) & BIDIR_TOP1(T,I,J) & MARGIN_TOP1_TOP2(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Consensus rules,"Given majority non-zero and bidirectional Top-1, a larger row margin (Top-1 minus Top-2 in the cutoff similarity row, assigned at the row¡¯s Top-1) supports a match."
 "6: COMPETITOR_GAP(T,I,J) & MAJ_NONZERO_AFTER(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Consensus rules,"Given majority non-zero, a larger competitor gap (mean of row and column margins at the pair) supports a match."
 "8: SCHEMA_STRING_SAME(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Context consistency rules,Identical normalized column names support a match.
 "6: VALUE_IN_RANGE(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Context consistency rules,"When both columns fall within recognized numeric ranges, it supports a match."
