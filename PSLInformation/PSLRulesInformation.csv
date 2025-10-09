@@ -25,7 +25,7 @@ Rules content,Rules type,Rules description
 "3: BOTH_HIGH_MISSING(T,I,J) & LOW_MARGIN(T,I,J) & !SIM_EQ1_ANY(T,I,J) -> ~MATCH(T,I,J,""matching"") ^2",Uncertainty suppression rules,High missingness with low margin and no 1.0 signal does not support a match.
 "3: BOTH_HIGH_CARD(T,I,J) & LOW_MARGIN(T,I,J) & !SIM_EQ1_ANY(T,I,J) -> ~MATCH(T,I,J,""matching"") ^2",Uncertainty suppression rules,High cardinality with low margin and no 1.0 signal does not support a match.
 "7: AGG_CUTOFF(T,I,J) & THRESH_STABLE_STRONG(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Error-correction rules,"Under strong cross-cut stability, higher cutoff aggregated similarity supports a match."
-"6: POST_HIGH_PRE_LOW(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Error-correction rules,The "high cutoff similarity and low origin-cutoff" condition supports a match.
+"6: POST_HIGH_PRE_LOW(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Error-correction rules,The high cutoff similarity and low origin-cutoff condition supports a match.
 "8: PRE_HIGH_POST_LOW(T,I,J) & ROW_ENTROPY_PRE_LOW(T,I,J) & SIM_PRE_VALUE_STATIC(T,I,J) -> MATCH(T,I,J,""matching"") ^2",Error-correction rules,"Given high pre-cut and low cutoff with low origin-cutoff row entropy, higher origin-cutoff value-distribution similarity supports a match."
 "7: LOW_MARGIN(T,I,J) & THRESH_UNSTABLE(T,I,J) & !SIM_EQ1_ANY(T,I,J) -> ~MATCH(T,I,J,""matching"") ^2",Error-correction rules,"Low margin with cross-cut instability and no 1.0 signal does not support a match, where low margin means the row margin is below the 20th-percentile threshold."
 "5: TOP1_CHANGED(T,I,J) & THRESH_UNSTABLE(T,I,J) -> ~MATCH(T,I,J,""matching"") ^2",Error-correction rules,A change of the Top-1 partner under instability does not support a match.
